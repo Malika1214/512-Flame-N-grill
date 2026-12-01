@@ -31,7 +31,6 @@
     };
   </script>
   <style>
-    /* Custom scrollbar & mobile tap refinements */
     body {
       font-family: 'Inter', system-ui, sans-serif;
       -webkit-tap-highlight-color: transparent;
@@ -55,7 +54,6 @@
   ====================================================================== -->
   <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-stone-200 shadow-sm">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-3">
-      <!-- Brand Identity -->
       <a href="#" class="flex items-center gap-2.5 group focus:outline-none">
         <div class="w-10 h-10 rounded-12 bg-brand flex items-center justify-center text-white font-black text-lg shadow-sm group-hover:bg-brand-dark transition">
           512
@@ -70,14 +68,12 @@
         </div>
       </a>
 
-      <!-- Desktop Quick Links -->
       <nav class="hidden md:flex items-center gap-7 text-sm font-semibold text-stone-700">
         <a href="#menu" class="hover:text-brand transition">Menu</a>
         <a href="#how-to-order" class="hover:text-brand transition">How to Order</a>
         <a href="#hours-location" class="hover:text-brand transition">Hours &amp; Location</a>
       </nav>
 
-      <!-- Live Order Cart Button -->
       <button
         id="openCartBtn"
         type="button"
@@ -97,7 +93,6 @@
       </button>
     </div>
 
-    <!-- Mobile Sub-Nav Strip -->
     <div class="md:hidden border-t border-stone-100 bg-white px-4 py-2 flex items-center justify-around text-xs font-semibold text-stone-700">
       <a href="#menu" class="py-1 hover:text-brand">Menu</a>
       <span class="text-stone-300">|</span>
@@ -111,7 +106,6 @@
        2. HERO SECTION
   ====================================================================== -->
   <section class="relative bg-stone-900 text-white overflow-hidden">
-    <!-- Subtle Warm Glow & Pattern -->
     <div class="absolute inset-0 bg-gradient-to-br from-stone-950 via-stone-900 to-orange-950/70"></div>
     <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 lg:py-20 grid lg:grid-cols-12 gap-8 items-center">
       <div class="lg:col-span-7 space-y-5">
@@ -125,7 +119,7 @@
         </h1>
 
         <p class="text-stone-300 text-base sm:text-lg max-w-2xl leading-relaxed">
-          From slow-simmered Mutton Karahi and saffron Chicken Biryani to stacked Halal smash burgers, sizzling shawarma wraps, and creamy Mango Lassi—cooked fresh to order.
+          From Mutton Karahi, Beef Pulao, and Chicken Biryani to Halal smash burgers, shawarma &amp; gyro, loaded fries, and Karak Chai—cooked fresh to order.
         </p>
 
         <div class="pt-2 flex flex-wrap items-center gap-3.5">
@@ -147,7 +141,6 @@
         </div>
       </div>
 
-      <!-- Featured Highlights Card -->
       <div class="lg:col-span-5 bg-white/5 border border-white/10 backdrop-blur-sm rounded-12 p-5 sm:p-6 space-y-4">
         <div class="flex items-center justify-between border-b border-white/10 pb-3">
           <span class="text-xs font-extrabold uppercase tracking-wider text-brand">Kitchen Highlights</span>
@@ -157,22 +150,22 @@
           <li class="flex items-start gap-3">
             <span class="mt-0.5 w-6 h-6 rounded-lg bg-brand/20 text-brand flex items-center justify-center font-bold shrink-0">1</span>
             <div>
-              <p class="font-bold text-white">Pakistani Specialties &amp; Weekend Classics</p>
-              <p class="text-stone-400 text-xs">Sarson ka Saag, Halwa Puri with Channa, Beef Pulao &amp; Wok Karahis.</p>
+              <p class="font-bold text-white">Pakistani Specialties &amp; Karahis</p>
+              <p class="text-stone-400 text-xs">Sarson ka Saag, Halwa Puri with Channa, Beef &amp; Mutton Pulao, Chicken &amp; Mutton Karahi.</p>
             </div>
           </li>
           <li class="flex items-start gap-3">
             <span class="mt-0.5 w-6 h-6 rounded-lg bg-brand/20 text-brand flex items-center justify-center font-bold shrink-0">2</span>
             <div>
-              <p class="font-bold text-white">Mediterranean Shawarma, Gyro &amp; Tikka</p>
-              <p class="text-stone-400 text-xs">Spit-roasted lamb &amp; beef wraps, basmati platters &amp; smoky paratha rolls.</p>
+              <p class="font-bold text-white">Chicken Tikka, Shawarma &amp; Gyro</p>
+              <p class="text-stone-400 text-xs">Chargrilled tikka plates &amp; paratha rolls, shawarma wraps, and basmati gyro platters.</p>
             </div>
           </li>
           <li class="flex items-start gap-3">
             <span class="mt-0.5 w-6 h-6 rounded-lg bg-brand/20 text-brand flex items-center justify-center font-bold shrink-0">3</span>
             <div>
-              <p class="font-bold text-white">Halal Burgers, Loaded Fries &amp; Chai</p>
-              <p class="text-stone-400 text-xs">Double patty cheeseburgers, jalapeno loaded fries, Karak Chai &amp; Lassi.</p>
+              <p class="font-bold text-white">Burgers, Loaded Fries, Desserts &amp; Chai</p>
+              <p class="text-stone-400 text-xs">Cheeseburgers, crispy chicken burgers, loaded fries, desserts, lassi &amp; Kashmiri chai.</p>
             </div>
           </li>
         </ul>
@@ -217,9 +210,7 @@
   <main id="menu" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
     <div class="lg:grid lg:grid-cols-12 lg:gap-8 items-start">
 
-      <!-- LEFT COLUMN: MENU BROWSER (8 cols on desktop) -->
       <div class="lg:col-span-8 space-y-6">
-        <!-- Menu Header & Search -->
         <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
           <div>
             <span class="text-xs font-extrabold uppercase tracking-wider text-brand">100% Halal Menu</span>
@@ -238,25 +229,16 @@
           </div>
         </div>
 
-        <!-- Horizontal Category Filter Pills -->
         <div
           id="categoryTabs"
           class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1 sticky top-[101px] md:top-16 z-20 bg-stone-50/95 backdrop-blur py-2"
-        >
-          <!-- Injected dynamically via JS -->
-        </div>
+        ></div>
 
-        <!-- Menu Categories & Item Cards Container -->
-        <div id="menuContainer" class="space-y-10">
-          <!-- Injected dynamically via JS -->
-        </div>
+        <div id="menuContainer" class="space-y-10"></div>
       </div>
 
-      <!-- RIGHT COLUMN: STICKY ORDER SUMMARY & CHECKOUT PANEL (Desktop) -->
       <aside class="hidden lg:block lg:col-span-4 sticky top-20">
-        <div id="desktopCartMount" class="bg-white border border-stone-200 rounded-12 shadow-md overflow-hidden">
-          <!-- Shared Cart & Checkout UI rendered here -->
-        </div>
+        <div id="desktopCartMount" class="bg-white border border-stone-200 rounded-12 shadow-md overflow-hidden"></div>
       </aside>
 
     </div>
@@ -279,7 +261,6 @@
     </button>
   </div>
 
-  <!-- Slide-Over Cart Drawer (Used on Mobile, and when clicking Header Cart button) -->
   <div id="cartDrawerOverlay" class="fixed inset-0 z-50 hidden" aria-modal="true" role="dialog">
     <div id="cartDrawerBackdrop" class="fixed inset-0 bg-stone-950/60 backdrop-blur-xs transition-opacity"></div>
     <div class="fixed inset-y-0 right-0 max-w-full flex pl-10">
@@ -300,9 +281,7 @@
             </svg>
           </button>
         </div>
-        <div id="drawerCartMount" class="flex-1 overflow-y-auto">
-          <!-- Shared Cart & Checkout UI rendered here when drawer opens -->
-        </div>
+        <div id="drawerCartMount" class="flex-1 overflow-y-auto"></div>
       </div>
     </div>
   </div>
@@ -312,7 +291,6 @@
   ====================================================================== -->
   <footer id="hours-location" class="bg-stone-900 text-stone-300 border-t border-stone-800 pb-24 lg:pb-12">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 grid grid-cols-1 md:grid-cols-3 gap-8">
-      <!-- Brand Summary -->
       <div class="space-y-3">
         <div class="flex items-center gap-2.5">
           <div class="w-9 h-9 rounded-12 bg-brand flex items-center justify-center text-white font-black text-base">512</div>
@@ -326,7 +304,6 @@
         </p>
       </div>
 
-      <!-- Operating Hours -->
       <div class="space-y-3">
         <h3 class="text-sm font-extrabold uppercase tracking-wider text-white">Operating Hours</h3>
         <ul class="text-sm space-y-1.5 text-stone-400">
@@ -344,11 +321,10 @@
           </li>
         </ul>
         <p class="text-xs text-brand font-semibold pt-1">
-          * Halwa Puri with Channa featured fresh on weekends!
+          Breakfast &amp; Omelettes served daily!
         </p>
       </div>
 
-      <!-- Location & Contact -->
       <div class="space-y-3">
         <h3 class="text-sm font-extrabold uppercase tracking-wider text-white">Pickup &amp; Contact</h3>
         <p class="text-sm text-stone-400">
@@ -368,7 +344,7 @@
     </div>
   </footer>
 
-  <!-- Toast Notification for Quick Add Feedback -->
+  <!-- Toast Notification -->
   <div
     id="toast"
     class="fixed bottom-20 lg:bottom-6 left-1/2 -translate-x-1/2 z-50 bg-stone-900 text-white text-xs sm:text-sm font-semibold px-4 py-2.5 rounded-12 shadow-xl border border-stone-700 flex items-center gap-2 opacity-0 pointer-events-none transition-opacity duration-200"
@@ -378,167 +354,140 @@
   </div>
 
   <!-- =====================================================================
-       VANILLA JAVASCRIPT: MENU DATA, CART ENGINE, & ORDER SUBMISSION
+       VANILLA JAVASCRIPT: UPDATED MENU DATA, CART ENGINE, & CHECKOUT
   ====================================================================== -->
   <script>
-    // -----------------------------------------------------------------------
-    // 1. COMPLETE MENU DATA (Populated from 512 Flame & Grill menu & flyers)
-    // -----------------------------------------------------------------------
     const MENU_CATEGORIES = [
       {
         id: 'pakistani',
         name: 'Pakistani Specialties',
-        subtitle: 'Traditional flavors • Modern table',
+        subtitle: 'Traditional flavors • Simmered & wok-cooked classics',
         items: [
           {
-            id: 'sarson-saag',
+            id: 'sarson-saag-makki-roti',
             name: 'Sarson ka Saag with Makki ki Roti',
             price: 14.99,
             badge: 'Traditional',
-            description: 'Slow-cooked mustard greens finished with butter, served with traditional golden cornmeal flatbread.',
+            description: 'Mustard greens with traditional corn bread.',
           },
           {
-            id: 'halwa-puri',
+            id: 'halwa-puri-channa',
             name: 'Halwa Puri with Channa',
-            price: 12.99,
+            price: 15.99,
             badge: 'Weekend Favorite',
-            description: 'Golden, puffed fried puris served hot with sweet semolina halwa and savory spiced chickpea curry.',
+            description: 'Puffy fried puris, sweet halwa & chickpea curry.',
           },
           {
             id: 'beef-pulao',
             name: 'Beef Pulao',
-            price: 16.99,
+            price: 18.99,
             badge: 'Signature',
-            description: 'Fragrant long-grain basmati rice cooked in rich, aromatic beef bone broth with tender beef pieces.',
+            description: 'Fragrant basmati rice cooked in rich beef bone broth.',
           },
           {
             id: 'chicken-biryani',
             name: 'Chicken Biryani',
-            price: 15.99,
+            price: 16.99,
             badge: 'Popular',
-            description: 'Aromatic saffron-layered basmati rice cooked with warmly spiced bone-in chicken and herbs.',
+            description: 'Aromatic saffron layered basmati rice & spiced chicken.',
           },
           {
-            id: 'mutton-biryani',
-            name: 'Mutton Biryani',
-            price: 18.99,
-            description: 'Premium tender mutton layered with fragrant spiced basmati rice and caramelized onions.',
+            id: 'mutton-pulao',
+            name: 'Mutton Pulao',
+            price: 19.99,
+            badge: 'Chef Special',
+            description: 'Premium tender mutton in spiced basmati rice.',
           },
           {
             id: 'dal-chawal',
             name: 'Dal Chawal',
             price: 10.99,
             badge: 'Vegetarian',
-            description: 'Comforting cumin and garlic tempered yellow lentils served over steamed white basmati rice.',
+            description: 'Cumin & garlic yellow lentils over basmati rice.',
           },
           {
             id: 'chicken-karahi',
             name: 'Chicken Karahi',
             price: 17.99,
             badge: 'Wok-Cooked',
-            description: 'Traditional wok-cooked chicken simmered with fresh tomatoes, julienned ginger, garlic, and green chilies.',
+            description: 'Wok-cooked chicken with fresh tomatoes, ginger & chilies.',
           },
           {
             id: 'mutton-karahi',
             name: 'Mutton Karahi',
             price: 22.99,
-            badge: 'Chef Special',
-            description: 'Bone-in tender mutton seared in an iron karahi wok with fresh tomatoes, ginger, black pepper, and chilies.',
+            badge: 'Signature',
+            description: 'Tender goat/mutton simmered in rich tomato gravy.',
           },
         ],
       },
       {
-        id: 'shawarma-gyro',
-        name: 'Shawarma & Gyro',
-        subtitle: 'Spit-roasted meats • Warm pita & basmati platters',
+        id: 'tikka-breads',
+        name: 'Chicken Tikka & Fresh Breads',
+        subtitle: 'Flame-grilled tikka & fresh tawa/tandoor breads',
         items: [
           {
-            id: 'chicken-shawarma-plate',
-            name: 'Chicken Shawarma Plate',
-            price: 14.99,
-            description: 'Marinated spit-roasted chicken served over seasoned basmati rice with warm pita, salad, and garlic sauce.',
-          },
-          {
-            id: 'chicken-shawarma-wrap',
-            name: 'Chicken Shawarma Wrap',
+            id: 'single-chicken-tikka-plate',
+            name: 'Single Chicken Tikka Plate',
             price: 11.99,
-            description: 'Tender shaved chicken shawarma rolled in warm flatbread with pickles, crisp veggies, and creamy garlic sauce.',
-          },
-          {
-            id: 'beef-gyro-plate',
-            name: 'Beef Gyro Plate',
-            price: 15.99,
-            description: 'Seasoned carved beef gyro platter served with saffron basmati rice, pita bread, fresh salad, and cool tzatziki.',
-          },
-          {
-            id: 'beef-gyro-wrap',
-            name: 'Beef Gyro Wrap',
-            price: 12.99,
-            description: 'Warm pita filled with seasoned beef gyro slices, ripe tomatoes, red onions, and cool tzatziki sauce.',
-          },
-          {
-            id: 'beef-shawarma-wrap',
-            name: 'Beef Shawarma Wrap',
-            price: 13.99,
-            description: 'Spiced roasted beef shaved off the spit and wrapped with tahini sauce, pickles, and fresh herbs.',
-          },
-          {
-            id: 'lamb-beef-shawarma-wrap',
-            name: 'Lamb and Beef Shawarma Wrap',
-            price: 14.99,
-            badge: 'Popular',
-            description: 'Rich blend of spit-roasted lamb and beef rolled in warm flatbread with garlic and tahini sauces.',
-          },
-          {
-            id: 'lamb-beef-gyro-plate',
-            name: 'Lamb and Beef Gyro Plate',
-            price: 16.99,
-            description: 'Generous platter of carved lamb and beef gyro with basmati rice, warm pita bread, and tzatziki.',
-          },
-        ],
-      },
-      {
-        id: 'chicken-tikka',
-        name: 'Chicken Tikka & Pasta',
-        subtitle: 'Smoky flame-grilled tikka & creamy comfort classics',
-        items: [
-          {
-            id: 'chicken-tikka-plate',
-            name: 'Chicken Tikka Plate',
-            price: 14.99,
             badge: 'Flame-Grilled',
-            description: 'Chargrilled yogurt-and-spice marinated chicken tikka served with mint chutney, onions, and warm bread.',
+            description: 'Chicken grilled leg quarter with rice and mint chutney.',
           },
           {
-            id: 'chicken-tikka-rice',
-            name: 'Chicken Tikka with Rice',
-            price: 13.99,
-            badge: 'Winter Favorite',
-            description: 'Smoky flame-grilled chicken tikka served over seasoned basmati rice with house sauce.',
+            id: 'double-chicken-tikka-rice',
+            name: 'Double Chicken Tikka with Rice',
+            price: 16.99,
+            badge: 'Popular',
+            description: 'Smokey grilled tikka over basmati rice.',
           },
           {
             id: 'chicken-tikka-wrap',
             name: 'Chicken Tikka Wrap',
-            price: 11.99,
-            description: 'Chargrilled chicken tikka chunks wrapped in warm flatbread with crisp lettuce, onions, and mint chutney.',
+            price: 10.99,
+            description: 'Boneless tikka in warm bread with onions & mint sauce.',
           },
           {
             id: 'chicken-tikka-paratha-roll',
             name: 'Chicken Tikka Paratha Roll',
-            price: 12.99,
+            price: 9.99,
             badge: 'Street Classic',
-            description: 'Flaky pan-griddled paratha rolled around smoky chicken tikka, pickled onions, and green chutney.',
+            description: 'Tikka in crispy buttery paratha with chutney.',
           },
           {
-            id: 'chicken-alfredo-pasta',
-            name: 'Chicken Alfredo Pasta',
-            price: 13.99,
-            description: 'Tender pasta tossed in rich, velvety garlic parmesan cream sauce topped with seasoned grilled chicken.',
+            id: 'paratha',
+            name: 'Paratha',
+            price: 3.49,
+            description: 'Flaky, multi-layered whole wheat flatbread pan-griddled.',
+          },
+          {
+            id: 'cheese-paratha',
+            name: 'Cheese Paratha',
+            price: 5.99,
+            badge: 'Popular',
+            description: 'Crisp griddled paratha stuffed with melted cheese.',
+          },
+          {
+            id: 'makki-ki-roti',
+            name: 'Makki ki Roti',
+            price: 3.99,
+            description: 'Traditional corn bread cooked fresh on the tawa.',
+          },
+          {
+            id: 'sesame-naan',
+            name: 'Sesame Naan',
+            price: 4.49,
+            description: 'Soft baked flatbread topped with toasted sesame seeds.',
+          },
+          {
+            id: 'garlic-naan',
+            name: 'Garlic Naan',
+            price: 3.99,
+            description: 'Warm flatbread brushed with garlic and herbs.',
           },
         ],
       },
       {
-        id: 'burgers',
+        id: 'burgers-sandwiches',
         name: 'Burgers & Sandwiches',
         subtitle: '100% Halal flame-seared patties & crispy chicken',
         items: [
@@ -547,235 +496,315 @@
             name: 'Classic Beef Cheeseburger',
             price: 11.99,
             badge: 'Best Seller',
-            description: 'Juicy halal beef patty seared on the grill with melted cheddar cheese, crisp lettuce, tomato, and house sauce.',
+            description: 'Juicy halal beef patty with melted cheese and classic toppings.',
           },
           {
-            id: 'double-patty-burger',
-            name: 'Double Patty Burger',
+            id: 'beef-double-patty-burger',
+            name: 'Beef Double Patty Burger',
             price: 15.99,
             badge: 'Hungry Pick',
-            description: 'Two flame-grilled halal beef patties stacked with double melted cheese, pickles, and signature sauce.',
+            description: 'Two flame-grilled halal beef patties stacked with melted cheese.',
           },
           {
             id: 'chicken-patty-burger',
             name: 'Chicken Patty Burger',
             price: 10.99,
-            description: 'Seasoned grilled chicken patty topped with crisp lettuce, fresh tomato, and creamy mayo on a toasted bun.',
-          },
-          {
-            id: 'crispy-chicken-sandwich',
-            name: 'Crispy Chicken Sandwich',
-            price: 11.99,
-            description: 'Golden crunchy fried chicken breast layered with pickles and spicy-sweet house sauce on a brioche bun.',
+            description: 'Seasoned chicken patty served on a toasted bun with fresh toppings.',
           },
           {
             id: 'crispy-chicken-burger',
             name: 'Crispy Chicken Burger',
             price: 12.99,
-            description: 'Crispy spiced chicken fillet topped with melted cheese, shredded lettuce, and zesty burger sauce.',
+            badge: 'Popular',
+            description: 'Golden crispy chicken patty with sauce and fresh toppings.',
           },
         ],
       },
       {
-        id: 'fries',
-        name: 'Fries — Crispy & Loaded',
-        subtitle: 'Bold flavors • Loaded toppings • Ultimate comfort',
+        id: 'shawarma-gyro',
+        name: 'Shawarma & Gyro',
+        subtitle: 'Spit-roasted meats • Warm wraps & basmati platters',
         items: [
+          {
+            id: 'arabic-chicken-shawarma-plate',
+            name: 'Arabic Chicken Shawarma Plate',
+            price: 14.99,
+            badge: 'Signature',
+            description: 'Spit-roasted chicken shawarma platter served with sides and sauce.',
+          },
+          {
+            id: 'arabic-chicken-shawarma-wrap',
+            name: 'Arabic Chicken Shawarma Wrap',
+            price: 11.99,
+            description: 'Seasoned chicken shawarma rolled in warm flatbread.',
+          },
+          {
+            id: 'beef-shawarma-wrap',
+            name: 'Beef Shawarma Wrap',
+            price: 12.99,
+            description: 'Spiced roasted beef shaved off the spit and wrapped with sauce.',
+          },
+          {
+            id: 'lamb-beef-shawarma-wrap',
+            name: 'Lamb & Beef Shawarma Wrap',
+            price: 12.99,
+            badge: 'Popular',
+            description: 'Blend of spit-roasted lamb and beef rolled in warm flatbread.',
+          },
+          {
+            id: 'beef-gyro-plate',
+            name: 'Beef Gyro Plate',
+            price: 15.99,
+            description: 'Carved beef gyro served with rice, bread, and cool sauce.',
+          },
+          {
+            id: 'lamb-beef-gyro-plate',
+            name: 'Lamb & Beef Gyro Plate',
+            price: 15.99,
+            badge: 'Chef Special',
+            description: 'Generous platter of carved lamb and beef gyro.',
+          },
+        ],
+      },
+      {
+        id: 'pasta-spaghetti',
+        name: 'Pasta & Spaghetti',
+        subtitle: 'Creamy Alfredo & spicy spaghetti specials',
+        items: [
+          {
+            id: 'chicken-alfredo-pasta',
+            name: 'Chicken Alfredo Pasta',
+            price: 13.99,
+            description: 'Tender pasta tossed in creamy garlic parmesan sauce with chicken.',
+          },
+          {
+            id: 'spicy-spaghetti-veg',
+            name: 'Spicy Spaghetti Special (Veg)',
+            price: 11.99,
+            badge: 'Vegetarian',
+            description: 'Spiced vegetable spaghetti tossed with bold seasoning.',
+          },
+          {
+            id: 'spicy-spaghetti-non-veg',
+            name: 'Spicy Spaghetti Special (Non-Veg)',
+            price: 13.99,
+            badge: 'Spicy',
+            description: 'Spiced meat spaghetti tossed with bold seasoning.',
+          },
+        ],
+      },
+      {
+        id: 'soups-pakora-fries',
+        name: 'Soups, Pakora & Loaded Fries',
+        subtitle: 'Warm bowls, crispy fritters & loaded fries',
+        items: [
+          {
+            id: 'chicken-corn-soup',
+            name: 'Chicken Corn Soup',
+            price: 6.99,
+            description: 'Comforting warm chicken and sweet corn soup.',
+          },
+          {
+            id: 'veg-soup',
+            name: 'Veg Soup',
+            price: 5.99,
+            badge: 'Vegetarian',
+            description: 'Warm, hearty seasoned vegetable soup.',
+          },
+          {
+            id: 'mix-pakora',
+            name: 'Mix Pakora',
+            price: 7.99,
+            badge: 'Crispy',
+            description: 'Crispy golden fritters served hot.',
+          },
           {
             id: 'greek-fries',
             name: 'Greek Fries',
-            price: 8.99,
-            description: 'Golden fries tossed with oregano, garlic, crumbled feta cheese, and a drizzle of creamy herb dressing.',
+            price: 6.99,
+            description: 'Golden fries seasoned with herbs and Mediterranean flavor.',
           },
           {
             id: 'chicken-cheese-loaded-fries',
-            name: 'Chicken and Cheese Loaded Fries',
-            price: 12.99,
+            name: 'Chicken & Cheese Loaded Fries',
+            price: 9.99,
             badge: 'Fan Favorite',
-            description: 'Crispy fries piled high with seasoned grilled chicken, warm melted cheese sauce, and sliced jalapeños.',
+            description: 'Crispy fries piled high with seasoned chicken and melted cheese.',
           },
           {
             id: 'beef-loaded-fries',
             name: 'Beef Loaded Fries',
-            price: 13.99,
-            description: 'Seasoned fries topped with savory spiced halal beef, warm cheddar sauce, and signature house drizzle.',
+            price: 10.99,
+            badge: 'Popular',
+            description: 'Seasoned fries topped with savory spiced beef and cheese.',
           },
         ],
       },
       {
-        id: 'breakfast',
-        name: 'Breakfast',
-        subtitle: 'Freshly made • Served daily',
+        id: 'breakfast-omelettes',
+        name: 'Breakfast & Omelettes',
+        subtitle: 'Served daily • Freshly prepared morning classics',
         items: [
           {
             id: 'french-omelette',
             name: 'French Omelette',
             price: 8.99,
-            description: 'Fluffy, golden folded omelette seasoned with herbs and melted cheese, cooked fresh to order.',
+            description: 'Soft, folded omelette cooked fresh to order.',
           },
           {
             id: 'chicken-omelette',
             name: 'Chicken Omelette',
             price: 10.99,
-            description: 'Hearty three-egg omelette stuffed with spiced diced chicken, melted cheese, and fresh herbs.',
+            badge: 'Popular',
+            description: 'Hearty omelette filled with seasoned chicken.',
           },
           {
-            id: 'two-half-fried-eggs',
-            name: 'Two Half-Fried Eggs',
+            id: 'two-half-fried-eggs-bread',
+            name: 'Two Half-Fried Eggs with Bread',
             price: 6.99,
-            description: 'Two sunny-side-up eggs cooked to order with lightly crisped edges and a dash of black pepper.',
+            description: 'Two sunny-side-up eggs served with warm bread.',
           },
           {
             id: 'egg-sandwich',
             name: 'Egg Sandwich',
             price: 7.99,
-            description: 'Creamy seasoned egg salad layered between toasted whole-grain bread slices.',
+            description: 'Freshly prepared egg sandwich on toasted bread.',
           },
         ],
       },
       {
-        id: 'bread-paratha',
-        name: 'Bread & Paratha',
-        subtitle: 'Hot off the tawa & tandoor',
+        id: 'desserts-lassi-chai',
+        name: 'Desserts, Lassi & Chai',
+        subtitle: 'Sweet treats, creamy lassi, chai & refreshing drinks',
         items: [
           {
-            id: 'paratha',
-            name: 'Paratha',
-            price: 3.49,
-            description: 'Flaky, multi-layered whole wheat flatbread pan-griddled until golden with ghee.',
-          },
-          {
-            id: 'cheese-paratha',
-            name: 'Cheese Paratha',
+            id: 'mango-delight',
+            name: 'Mango Delight',
             price: 5.99,
-            badge: 'Popular',
-            description: 'Crisp griddled paratha stuffed with gooey melted cheese and mild herbs.',
+            badge: 'Dessert',
+            description: 'Sweet, chilled mango dessert.',
           },
           {
-            id: 'makki-ki-roti',
-            name: 'Makki ki Roti',
-            price: 3.99,
-            description: 'Rustic hand-patted golden cornmeal flatbread cooked on a hot tawa—ideal with Sarson ka Saag.',
+            id: 'desi-ghee-halwa',
+            name: 'Desi Ghee Halwa',
+            price: 5.99,
+            badge: 'Traditional',
+            description: 'Rich sweet halwa prepared with desi ghee.',
           },
-        ],
-      },
-      {
-        id: 'drinks',
-        name: 'Lassi & Drinks',
-        subtitle: 'Chilled yogurt lassis, traditional chai & refreshments',
-        items: [
           {
             id: 'sweet-lassi',
             name: 'Sweet Lassi',
             price: 4.99,
-            description: 'Chilled, frothy traditional yogurt drink lightly sweetened and blended smooth.',
-          },
-          {
-            id: 'mango-lassi',
-            name: 'Mango Lassi',
-            price: 5.99,
-            badge: 'Must Try',
-            description: 'Rich, creamy Alphonso mango and yogurt smoothie blended to perfection.',
+            description: 'Chilled, creamy sweetened yogurt drink.',
           },
           {
             id: 'salty-lassi',
             name: 'Salty Lassi',
             price: 4.99,
-            description: 'Refreshing savory churned yogurt drink with a hint of roasted cumin and salt.',
+            description: 'Refreshing savory yogurt drink.',
+          },
+          {
+            id: 'mango-lassi',
+            name: 'Mango Lassi',
+            price: 5.99,
+            badge: 'Popular',
+            description: 'Smooth mango and yogurt refreshment.',
           },
           {
             id: 'karak-desi-chai',
             name: 'Karak Desi Chai',
             price: 3.49,
-            badge: 'Hot',
-            description: 'Strong, aromatic Pakistani milk tea brewed with crushed green cardamom.',
+            badge: 'Signature',
+            description: 'Strong, slow-brewed spiced milk tea.',
+          },
+          {
+            id: 'kashmiri-pink-chai',
+            name: 'Kashmiri Pink Chai',
+            price: 4.49,
+            description: 'Velvety pink milk tea with aromatic spices and nuts.',
           },
           {
             id: 'coffee',
             name: 'Coffee',
             price: 2.99,
-            description: 'Freshly brewed hot roast coffee.',
+            description: 'Freshly brewed hot coffee.',
           },
           {
-            id: 'bottled-soda',
-            name: 'Bottled Soda',
-            price: 2.49,
-            description: 'Ice-cold assorted bottled sodas (specify Coke, Sprite, Diet, or Fanta in notes).',
+            id: 'mint-margrita',
+            name: 'Mint Margrita',
+            price: 4.99,
+            description: 'Chilled mint and citrus cooler.',
+          },
+          {
+            id: 'lemon-soda',
+            name: 'Lemon Soda',
+            price: 3.99,
+            description: 'Crisp sparkling lemon refreshment.',
+          },
+          {
+            id: 'bottled-sodas',
+            name: 'Bottled Sodas',
+            price: 1.99,
+            description: 'Chilled assorted bottled sodas.',
           },
           {
             id: 'bottled-water',
             name: 'Bottled Water',
-            price: 1.99,
-            description: 'Chilled purified bottled spring water.',
+            price: 0.99,
+            description: 'Crisp bottled drinking water.',
           },
         ],
       },
     ];
 
-    // -----------------------------------------------------------------------
-    // 2. APPLICATION STATE
-    // -----------------------------------------------------------------------
-    const TAX_RATE = 0.0825; // Austin, TX 8.25% sales tax
+    const TAX_RATE = 0.0825;
+    const DELIVERY_FEE = 3.99;
+
     let activeCategory = 'all';
     let searchQuery = '';
-    let cart = []; // Array of { key, id, name, price, qty, note }
-    let submittedOrder = null; // Stores confirmation details after form submit
+    let cart = [];
+    let orderType = 'pickup';
+    let lastOrderConfirmation = null;
 
-    // -----------------------------------------------------------------------
-    // 3. DOM REFERENCES
-    // -----------------------------------------------------------------------
-    const categoryTabsEl = document.getElementById('categoryTabs');
-    const menuContainerEl = document.getElementById('menuContainer');
-    const menuSearchEl = document.getElementById('menuSearch');
-    const navCartCountEl = document.getElementById('navCartCount');
-    const mobileBottomBarEl = document.getElementById('mobileBottomBar');
-    const mobileBarCountEl = document.getElementById('mobileBarCount');
-    const mobileBarTotalEl = document.getElementById('mobileBarTotal');
-    const desktopCartMountEl = document.getElementById('desktopCartMount');
-    const drawerCartMountEl = document.getElementById('drawerCartMount');
-    const cartDrawerOverlayEl = document.getElementById('cartDrawerOverlay');
-    const toastEl = document.getElementById('toast');
-    const toastMsgEl = document.getElementById('toastMsg');
+    const formatMoney = (amount) => `$${Number(amount).toFixed(2)}`;
 
-    // -----------------------------------------------------------------------
-    // 4. HELPER UTILITIES
-    // -----------------------------------------------------------------------
-    const formatCurrency = (num) => `$${num.toFixed(2)}`;
+    const findMenuItem = (itemId) => {
+      for (const cat of MENU_CATEGORIES) {
+        const found = cat.items.find((item) => item.id === itemId);
+        if (found) return { ...found, categoryName: cat.name };
+      }
+      return null;
+    };
 
-    let toastTimer = null;
-    function showToast(message) {
-      toastMsgEl.textContent = message;
-      toastEl.classList.remove('opacity-0', 'pointer-events-none');
-      clearTimeout(toastTimer);
-      toastTimer = setTimeout(() => {
-        toastEl.classList.add('opacity-0', 'pointer-events-none');
-      }, 2200);
-    }
+    const showToast = (message) => {
+      const toast = document.getElementById('toast');
+      const toastMsg = document.getElementById('toastMsg');
+      toastMsg.textContent = message;
+      toast.classList.remove('opacity-0', 'pointer-events-none');
+      toast.classList.add('opacity-100');
+      clearTimeout(showToast._timer);
+      showToast._timer = setTimeout(() => {
+        toast.classList.remove('opacity-100');
+        toast.classList.add('opacity-0', 'pointer-events-none');
+      }, 1800);
+    };
 
-    function getCartTotals() {
-      const itemCount = cart.reduce((sum, item) => sum + item.qty, 0);
-      const subtotal = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
-      const tax = subtotal * TAX_RATE;
-      const total = subtotal + tax;
-      return { itemCount, subtotal, tax, total };
-    }
+    const renderCategoryTabs = () => {
+      const tabsEl = document.getElementById('categoryTabs');
+      const allTab = { id: 'all', name: 'All Menu' };
+      const tabs = [allTab, ...MENU_CATEGORIES.map((c) => ({ id: c.id, name: c.name }))];
 
-    // -----------------------------------------------------------------------
-    // 5. RENDER CATEGORY TABS & MENU CARDS
-    // -----------------------------------------------------------------------
-    function renderCategoryTabs() {
-      const tabs = [{ id: 'all', name: 'All Items' }, ...MENU_CATEGORIES.map((c) => ({ id: c.id, name: c.name }))];
-      categoryTabsEl.innerHTML = tabs
+      tabsEl.innerHTML = tabs
         .map((tab) => {
           const isActive = activeCategory === tab.id;
           return `
             <button
               type="button"
-              data-cat="${tab.id}"
-              class="cat-tab shrink-0 px-4 py-2 rounded-12 text-xs sm:text-sm font-bold transition cursor-pointer ${
+              data-category="${tab.id}"
+              class="category-pill shrink-0 px-4 py-2 rounded-full text-xs sm:text-sm font-bold transition cursor-pointer ${
                 isActive
                   ? 'bg-brand text-white shadow-sm'
-                  : 'bg-white text-stone-700 border border-stone-200 hover:border-brand/50 hover:text-brand'
+                  : 'bg-white text-stone-700 border border-stone-200 hover:border-brand hover:text-brand'
               }"
             >
               ${tab.name}
@@ -784,116 +813,125 @@
         })
         .join('');
 
-      document.querySelectorAll('.cat-tab').forEach((btn) => {
+      tabsEl.querySelectorAll('.category-pill').forEach((btn) => {
         btn.addEventListener('click', () => {
-          activeCategory = btn.dataset.cat;
+          activeCategory = btn.dataset.category;
           renderCategoryTabs();
           renderMenu();
         });
       });
-    }
+    };
 
-    function renderMenu() {
+    const renderMenu = () => {
+      const container = document.getElementById('menuContainer');
       const q = searchQuery.trim().toLowerCase();
 
-      const filteredCategories = MENU_CATEGORIES.filter(
-        (cat) => activeCategory === 'all' || cat.id === activeCategory
-      )
+      const filteredCategories = MENU_CATEGORIES
+        .filter((cat) => activeCategory === 'all' || cat.id === activeCategory)
         .map((cat) => {
-          const matchingItems = cat.items.filter(
-            (item) =>
-              !q ||
+          const items = cat.items.filter((item) => {
+            if (!q) return true;
+            return (
               item.name.toLowerCase().includes(q) ||
               item.description.toLowerCase().includes(q) ||
               cat.name.toLowerCase().includes(q)
-          );
-          return { ...cat, items: matchingItems };
+            );
+          });
+          return { ...cat, items };
         })
         .filter((cat) => cat.items.length > 0);
 
       if (filteredCategories.length === 0) {
-        menuContainerEl.innerHTML = `
-          <div class="bg-white border border-stone-200 rounded-12 p-8 text-center space-y-2">
-            <p class="font-bold text-stone-900">No dishes matched "${searchQuery}"</p>
-            <p class="text-sm text-stone-500">Try searching for Biryani, Karahi, Shawarma, Burger, Fries, or Lassi.</p>
+        container.innerHTML = `
+          <div class="bg-white border border-stone-200 rounded-12 p-8 text-center space-y-3">
+            <p class="font-bold text-stone-900 text-base">No matching items found</p>
+            <p class="text-sm text-stone-500">Try clearing your search or switching menu categories.</p>
             <button
               type="button"
-              id="resetSearchBtn"
-              class="mt-2 inline-flex items-center px-4 py-2 rounded-12 bg-brand text-white text-xs font-bold"
+              id="resetMenuFiltersBtn"
+              class="inline-flex items-center px-4 py-2 rounded-12 bg-brand text-white text-sm font-bold hover:bg-brand-dark transition"
             >
-              Reset Filter
+              Show Full Menu
             </button>
           </div>
         `;
-        document.getElementById('resetSearchBtn')?.addEventListener('click', () => {
-          searchQuery = '';
+        document.getElementById('resetMenuFiltersBtn')?.addEventListener('click', () => {
           activeCategory = 'all';
-          menuSearchEl.value = '';
+          searchQuery = '';
+          document.getElementById('menuSearch').value = '';
           renderCategoryTabs();
           renderMenu();
         });
         return;
       }
 
-      menuContainerEl.innerHTML = filteredCategories
+      container.innerHTML = filteredCategories
         .map(
           (cat) => `
-          <section class="space-y-4">
-            <div class="border-b border-stone-200 pb-2 flex flex-wrap items-baseline justify-between gap-2">
+          <section aria-labelledby="heading-${cat.id}" class="space-y-4">
+            <div class="border-b border-stone-200 pb-2.5 flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
               <div>
-                <h3 class="text-xl font-black text-stone-900 tracking-tight">${cat.name}</h3>
-                <p class="text-xs font-medium text-stone-500">${cat.subtitle}</p>
+                <h3 id="heading-${cat.id}" class="text-xl font-black text-stone-900 tracking-tight">${cat.name}</h3>
+                <p class="text-xs sm:text-sm text-stone-500">${cat.subtitle}</p>
               </div>
-              <span class="text-xs font-bold text-stone-400">${cat.items.length} items</span>
+              <span class="text-xs font-semibold text-stone-400">${cat.items.length} ${cat.items.length === 1 ? 'item' : 'items'}</span>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
               ${cat.items
-                .map(
-                  (item) => `
-                <article class="bg-white border border-stone-200 hover:border-brand/60 rounded-12 p-4 sm:p-5 flex flex-col justify-between shadow-2xs transition">
-                  <div class="space-y-2">
-                    <div class="flex items-start justify-between gap-3">
-                      <h4 class="font-extrabold text-base text-stone-900 leading-snug">
-                        ${item.name}
-                      </h4>
-                      <span class="font-black text-base text-brand shrink-0">
-                        ${formatCurrency(item.price)}
-                      </span>
-                    </div>
+                .map((item) => {
+                  const inCart = cart.find((c) => c.id === item.id);
+                  return `
+                    <article class="bg-white border border-stone-200/90 hover:border-brand/60 rounded-12 p-4 flex flex-col justify-between gap-4 shadow-2xs transition">
+                      <div class="space-y-1.5">
+                        <div class="flex items-start justify-between gap-2">
+                          <h4 class="font-bold text-stone-900 text-base leading-snug">${item.name}</h4>
+                          <span class="font-extrabold text-stone-900 text-base shrink-0">${formatMoney(item.price)}</span>
+                        </div>
+                        ${
+                          item.badge
+                            ? `<span class="inline-block text-[11px] font-bold uppercase tracking-wide px-2 py-0.5 rounded-full bg-brand-light text-brand-dark border border-brand-border">${item.badge}</span>`
+                            : ''
+                        }
+                        <p class="text-xs sm:text-sm text-stone-600 leading-relaxed">${item.description}</p>
+                      </div>
 
-                    ${
-                      item.badge
-                        ? `<span class="inline-block text-[11px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-md bg-brand-light text-brand-dark border border-brand-border">${item.badge}</span>`
-                        : ''
-                    }
-
-                    <p class="text-xs sm:text-sm text-stone-600 leading-relaxed">
-                      ${item.description}
-                    </p>
-                  </div>
-
-                  <div class="mt-4 pt-3 border-t border-stone-100 space-y-2.5">
-                    <input
-                      type="text"
-                      id="note-${item.id}"
-                      placeholder="Optional notes (e.g., extra spicy, no onions)..."
-                      class="w-full text-xs px-3 py-2 bg-stone-50 border border-stone-200 rounded-12 text-stone-800 placeholder-stone-400 focus:outline-none focus:bg-white focus:border-brand"
-                    />
-                    <button
-                      type="button"
-                      data-add-id="${item.id}"
-                      class="add-to-order-btn w-full py-2.5 px-4 bg-stone-900 hover:bg-brand active:scale-[0.99] text-white font-bold text-xs sm:text-sm rounded-12 flex items-center justify-center gap-1.5 transition cursor-pointer"
-                    >
-                      <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4" />
-                      </svg>
-                      Add to Order
-                    </button>
-                  </div>
-                </article>
-              `
-                )
+                      <div class="flex items-center justify-between pt-2 border-t border-stone-100">
+                        <span class="text-[11px] font-semibold text-emerald-700">100% Halal</span>
+                        ${
+                          inCart
+                            ? `
+                              <div class="inline-flex items-center gap-2 bg-brand-light border border-brand-border rounded-12 p-1">
+                                <button
+                                  type="button"
+                                  data-dec="${item.id}"
+                                  aria-label="Decrease quantity of ${item.name}"
+                                  class="w-7 h-7 rounded-lg bg-white text-stone-800 font-extrabold text-sm flex items-center justify-center border border-stone-200 hover:bg-stone-100 cursor-pointer"
+                                >−</button>
+                                <span class="text-xs font-black text-stone-900 min-w-[18px] text-center">${inCart.qty}</span>
+                                <button
+                                  type="button"
+                                  data-inc="${item.id}"
+                                  aria-label="Increase quantity of ${item.name}"
+                                  class="w-7 h-7 rounded-lg bg-brand text-white font-extrabold text-sm flex items-center justify-center hover:bg-brand-dark cursor-pointer"
+                                >+</button>
+                              </div>
+                            `
+                            : `
+                              <button
+                                type="button"
+                                data-add="${item.id}"
+                                class="inline-flex items-center gap-1.5 bg-stone-900 hover:bg-brand text-white text-xs font-bold px-3.5 py-2 rounded-12 transition cursor-pointer"
+                              >
+                                <span>Add to Order</span>
+                                <span class="text-sm leading-none">+</span>
+                              </button>
+                            `
+                        }
+                      </div>
+                    </article>
+                  `;
+                })
                 .join('')}
             </div>
           </section>
@@ -901,411 +939,334 @@
         )
         .join('');
 
-      // Attach Add to Order Listeners
-      document.querySelectorAll('.add-to-order-btn').forEach((btn) => {
-        btn.addEventListener('click', () => {
-          const itemId = btn.dataset.addId;
-          addItemToCart(itemId);
-        });
+      container.querySelectorAll('[data-add]').forEach((btn) => {
+        btn.addEventListener('click', () => addToCart(btn.dataset.add));
       });
-    }
+      container.querySelectorAll('[data-inc]').forEach((btn) => {
+        btn.addEventListener('click', () => addToCart(btn.dataset.inc));
+      });
+      container.querySelectorAll('[data-dec]').forEach((btn) => {
+        btn.addEventListener('click', () => decrementCart(btn.dataset.dec));
+      });
+    };
 
-    // -----------------------------------------------------------------------
-    // 6. CART LOGIC (ADD, INCREMENT, DECREMENT, REMOVE)
-    // -----------------------------------------------------------------------
-    function findMenuItemById(id) {
-      for (const cat of MENU_CATEGORIES) {
-        const found = cat.items.find((i) => i.id === id);
-        if (found) return found;
-      }
-      return null;
-    }
-
-    function addItemToCart(itemId) {
-      const menuItem = findMenuItemById(itemId);
+    const addToCart = (itemId) => {
+      lastOrderConfirmation = null;
+      const menuItem = findMenuItem(itemId);
       if (!menuItem) return;
 
-      // Clear any previous confirmation state if user starts building a new cart
-      if (submittedOrder) {
-        submittedOrder = null;
-      }
-
-      const noteInput = document.getElementById(`note-${itemId}`);
-      const noteText = noteInput ? noteInput.value.trim() : '';
-      const compositeKey = `${itemId}::${noteText.toLowerCase()}`;
-
-      const existing = cart.find((entry) => entry.key === compositeKey);
+      const existing = cart.find((c) => c.id === itemId);
       if (existing) {
         existing.qty += 1;
       } else {
         cart.push({
-          key: compositeKey,
           id: menuItem.id,
           name: menuItem.name,
           price: menuItem.price,
           qty: 1,
-          note: noteText,
+          note: '',
         });
       }
-
-      if (noteInput) noteInput.value = '';
-      renderCartUI();
       showToast(`Added ${menuItem.name}`);
-    }
+      syncAllUI();
+    };
 
-    function updateItemQty(key, delta) {
-      const idx = cart.findIndex((item) => item.key === key);
+    const decrementCart = (itemId) => {
+      const idx = cart.findIndex((c) => c.id === itemId);
       if (idx === -1) return;
-
-      cart[idx].qty += delta;
-      if (cart[idx].qty <= 0) {
+      if (cart[idx].qty > 1) {
+        cart[idx].qty -= 1;
+      } else {
         cart.splice(idx, 1);
       }
-      renderCartUI();
-    }
+      syncAllUI();
+    };
 
-    // -----------------------------------------------------------------------
-    // 7. ORDER SUMMARY, CHECKOUT FORM & CONFIRMATION RENDERER
-    // -----------------------------------------------------------------------
-    function buildOrderPanelHTML() {
-      // State A: Order Confirmation Receipt
-      if (submittedOrder) {
+    const updateItemNote = (itemId, noteValue) => {
+      const entry = cart.find((c) => c.id === itemId);
+      if (entry) {
+        entry.note = noteValue;
+      }
+    };
+
+    const buildCartHTML = () => {
+      const subtotal = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
+      const deliveryFee = cart.length > 0 && orderType === 'delivery' ? DELIVERY_FEE : 0;
+      const tax = (subtotal + deliveryFee) * TAX_RATE;
+      const total = subtotal + deliveryFee + tax;
+
+      if (lastOrderConfirmation) {
         return `
-          <div class="p-5 sm:p-6 space-y-5">
-            <div class="bg-emerald-50 border border-emerald-200 rounded-12 p-4 text-center space-y-1.5">
-              <div class="w-10 h-10 mx-auto rounded-full bg-emerald-600 text-white flex items-center justify-center font-black">
-                ✓
+          <div class="p-6 space-y-5">
+            <div class="rounded-12 bg-emerald-50 border border-emerald-200 p-4 space-y-2">
+              <div class="flex items-center gap-2 text-emerald-800 font-extrabold text-sm">
+                <span class="w-2.5 h-2.5 rounded-full bg-emerald-600"></span>
+                Order Reference #${lastOrderConfirmation.ref}
               </div>
-              <p class="text-xs font-extrabold uppercase tracking-wider text-emerald-700">Order Confirmed</p>
-              <h4 class="text-lg font-black text-stone-900">Ref #${submittedOrder.refNumber}</h4>
+              <p class="text-sm font-bold text-stone-900">
+                Thank you, ${lastOrderConfirmation.customerName}! Your ${lastOrderConfirmation.orderType === 'delivery' ? 'delivery' : 'pickup'} order has been logged.
+              </p>
               <p class="text-xs text-stone-600">
-                Thank you, <strong>${submittedOrder.customerName}</strong>! Your halal order is queued at 512 Flame &amp; Grill.
+                Pay ${lastOrderConfirmation.orderType === 'delivery' ? 'on delivery' : 'at pickup'} • Estimated Total: <strong>${formatMoney(lastOrderConfirmation.total)}</strong>
               </p>
             </div>
-
-            <div class="bg-stone-50 border border-stone-200 rounded-12 p-4 space-y-2 text-xs">
-              <div class="flex justify-between">
-                <span class="text-stone-500">Phone:</span>
-                <span class="font-bold text-stone-900">${submittedOrder.phone}</span>
-              </div>
-              <div class="flex justify-between">
-                <span class="text-stone-500">Order Type &amp; Time:</span>
-                <span class="font-bold text-stone-900">${submittedOrder.fulfillment}</span>
-              </div>
-              <div class="flex justify-between">
-                <span class="text-stone-500">Payment Method:</span>
-                <span class="font-bold text-brand-dark">${submittedOrder.paymentNote}</span>
-              </div>
-            </div>
-
-            <div class="space-y-2">
-              <p class="text-xs font-extrabold uppercase tracking-wider text-stone-500">Items Ordered</p>
-              <ul class="divide-y divide-stone-100 border-y border-stone-200 text-xs">
-                ${submittedOrder.items
-                  .map(
-                    (item) => `
-                  <li class="py-2 flex justify-between gap-2">
-                    <div>
-                      <span class="font-bold text-stone-900">${item.qty}x ${item.name}</span>
-                      ${item.note ? `<p class="text-[11px] text-stone-500 italic">Note: ${item.note}</p>` : ''}
-                    </div>
-                    <span class="font-semibold text-stone-800">${formatCurrency(item.price * item.qty)}</span>
-                  </li>
-                `
-                  )
-                  .join('')}
-              </ul>
-              <div class="pt-1 space-y-1 text-xs">
-                <div class="flex justify-between text-stone-500">
-                  <span>Subtotal</span>
-                  <span>${formatCurrency(submittedOrder.subtotal)}</span>
-                </div>
-                <div class="flex justify-between text-stone-500">
-                  <span>Est. Tax (8.25%)</span>
-                  <span>${formatCurrency(submittedOrder.tax)}</span>
-                </div>
-                <div class="flex justify-between text-sm font-black text-stone-900 pt-1 border-t border-stone-200">
-                  <span>Total Due</span>
-                  <span class="text-brand">${formatCurrency(submittedOrder.total)}</span>
-                </div>
-              </div>
-            </div>
-
             <button
               type="button"
-              data-action="new-order"
-              class="w-full py-3 px-4 bg-brand hover:bg-brand-dark text-white font-bold text-sm rounded-12 shadow-sm transition cursor-pointer"
+              id="startNewOrderBtn"
+              class="w-full bg-brand hover:bg-brand-dark text-white font-bold py-3 px-4 rounded-12 text-sm transition cursor-pointer"
             >
-              Start a New Order
+              Start Another Order
             </button>
           </div>
         `;
       }
 
-      // State B: Empty Cart
       if (cart.length === 0) {
         return `
           <div class="p-6 text-center space-y-3">
-            <div class="w-12 h-12 mx-auto rounded-12 bg-brand-light text-brand flex items-center justify-center">
-              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
-              </svg>
-            </div>
-            <h4 class="font-extrabold text-base text-stone-900">Your Order Bag is Empty</h4>
-            <p class="text-xs text-stone-500 leading-relaxed">
-              Tap <strong>Add to Order</strong> on any Pakistani specialty, wrap, burger, or lassi to start your order.
-            </p>
+            <div class="w-12 h-12 rounded-full bg-stone-100 text-stone-400 mx-auto flex items-center justify-center font-black text-xl">512</div>
+            <h3 class="font-extrabold text-stone-900 text-base">Your order bag is empty</h3>
+            <p class="text-xs sm:text-sm text-stone-500">Tap <strong>Add to Order</strong> on any dish, burger, wrap, or chai to begin.</p>
           </div>
         `;
       }
 
-      // State C: Active Cart + Checkout Form
-      const { itemCount, subtotal, tax, total } = getCartTotals();
-
       return `
-        <div class="p-4 sm:p-5 space-y-5">
-          <!-- Cart Header -->
-          <div class="flex items-center justify-between border-b border-stone-200 pb-3">
-            <div>
-              <h4 class="font-extrabold text-base text-stone-900">Order Summary</h4>
-              <p class="text-xs text-stone-500">${itemCount} ${itemCount === 1 ? 'item' : 'items'} in your bag</p>
-            </div>
-            <button
-              type="button"
-              data-action="clear-cart"
-              class="text-xs font-semibold text-stone-400 hover:text-red-600 transition cursor-pointer"
-            >
-              Clear All
+        <div class="p-5 space-y-5">
+          <div class="flex items-center justify-between border-b border-stone-100 pb-3">
+            <h3 class="font-extrabold text-base text-stone-900">Order Summary</h3>
+            <button type="button" id="clearCartBtn" class="text-xs font-semibold text-stone-500 hover:text-red-600 transition cursor-pointer">
+              Clear bag
             </button>
           </div>
 
-          <!-- Cart Items List -->
-          <div class="space-y-3 max-h-64 overflow-y-auto pr-1">
+          <div class="grid grid-cols-2 gap-2 bg-stone-100 p-1 rounded-12">
+            <button
+              type="button"
+              data-ordertype="pickup"
+              class="order-type-btn py-2 px-3 rounded-lg text-xs font-extrabold transition cursor-pointer ${
+                orderType === 'pickup' ? 'bg-white text-stone-900 shadow-xs' : 'text-stone-600 hover:text-stone-900'
+              }"
+            >
+              Pickup (Free)
+            </button>
+            <button
+              type="button"
+              data-ordertype="delivery"
+              class="order-type-btn py-2 px-3 rounded-lg text-xs font-extrabold transition cursor-pointer ${
+                orderType === 'delivery' ? 'bg-white text-stone-900 shadow-xs' : 'text-stone-600 hover:text-stone-900'
+              }"
+            >
+              Delivery (${formatMoney(DELIVERY_FEE)})
+            </button>
+          </div>
+
+          <div class="space-y-3 max-h-80 overflow-y-auto pr-1">
             ${cart
               .map(
                 (item) => `
-              <div class="bg-stone-50 border border-stone-200/80 rounded-12 p-3 flex items-start justify-between gap-2.5">
-                <div class="min-w-0 flex-1">
-                  <p class="font-bold text-xs sm:text-sm text-stone-900 leading-snug">${item.name}</p>
-                  <p class="text-xs font-semibold text-brand mt-0.5">${formatCurrency(item.price * item.qty)}</p>
-                  ${
-                    item.note
-                      ? `<p class="text-[11px] text-stone-600 bg-white border border-stone-200 rounded px-2 py-0.5 mt-1.5 break-words">Note: ${item.note}</p>`
-                      : ''
-                  }
+                <div class="border border-stone-200/90 rounded-12 p-3 space-y-2 bg-stone-50/50">
+                  <div class="flex items-start justify-between gap-2">
+                    <div>
+                      <p class="font-bold text-sm text-stone-900 leading-snug">${item.name}</p>
+                      <p class="text-xs text-stone-500">${formatMoney(item.price)} each</p>
+                    </div>
+                    <span class="font-extrabold text-sm text-stone-900">${formatMoney(item.price * item.qty)}</span>
+                  </div>
+                  <div class="flex items-center justify-between gap-2">
+                    <input
+                      type="text"
+                      data-note="${item.id}"
+                      value="${item.note.replace(/"/g, '&quot;')}"
+                      placeholder="Spice / chutney note..."
+                      class="flex-1 text-xs bg-white border border-stone-200 rounded-lg px-2.5 py-1.5 focus:outline-none focus:ring-1 focus:ring-brand"
+                    />
+                    <div class="inline-flex items-center gap-1.5 bg-white border border-stone-200 rounded-lg p-0.5">
+                      <button type="button" data-dec="${item.id}" class="w-6 h-6 rounded text-stone-700 font-bold hover:bg-stone-100 cursor-pointer">−</button>
+                      <span class="text-xs font-extrabold min-w-[16px] text-center">${item.qty}</span>
+                      <button type="button" data-inc="${item.id}" class="w-6 h-6 rounded bg-brand text-white font-bold hover:bg-brand-dark cursor-pointer">+</button>
+                    </div>
+                  </div>
                 </div>
-
-                <!-- +/- Stepper Controls -->
-                <div class="flex items-center gap-1.5 bg-white border border-stone-200 rounded-12 p-1 shrink-0">
-                  <button
-                    type="button"
-                    data-qty-key="${item.key}"
-                    data-delta="-1"
-                    aria-label="Decrease quantity"
-                    class="qty-btn w-7 h-7 rounded-lg bg-stone-100 hover:bg-stone-200 text-stone-800 font-black text-sm flex items-center justify-center cursor-pointer"
-                  >
-                    &minus;
-                  </button>
-                  <span class="w-5 text-center text-xs font-extrabold text-stone-900">${item.qty}</span>
-                  <button
-                    type="button"
-                    data-qty-key="${item.key}"
-                    data-delta="1"
-                    aria-label="Increase quantity"
-                    class="qty-btn w-7 h-7 rounded-lg bg-brand text-white hover:bg-brand-dark font-black text-sm flex items-center justify-center cursor-pointer"
-                  >
-                    +
-                  </button>
-                </div>
-              </div>
-            `
+              `
               )
               .join('')}
           </div>
 
-          <!-- Totals Breakdown -->
-          <div class="bg-stone-50 border border-stone-200 rounded-12 p-3.5 space-y-1.5 text-xs">
+          <div class="border-t border-stone-200 pt-3 space-y-1.5 text-xs sm:text-sm">
             <div class="flex justify-between text-stone-600">
               <span>Subtotal</span>
-              <span class="font-semibold">${formatCurrency(subtotal)}</span>
+              <span class="font-semibold text-stone-900">${formatMoney(subtotal)}</span>
             </div>
+            ${
+              orderType === 'delivery'
+                ? `<div class="flex justify-between text-stone-600">
+                    <span>Delivery Fee</span>
+                    <span class="font-semibold text-stone-900">${formatMoney(deliveryFee)}</span>
+                  </div>`
+                : ''
+            }
             <div class="flex justify-between text-stone-600">
-              <span>Estimated Tax (8.25%)</span>
-              <span class="font-semibold">${formatCurrency(tax)}</span>
+              <span>Est. Tax (8.25%)</span>
+              <span class="font-semibold text-stone-900">${formatMoney(tax)}</span>
             </div>
-            <div class="flex justify-between text-base font-black text-stone-900 pt-2 border-t border-stone-200">
+            <div class="flex justify-between text-base font-black text-stone-900 pt-2 border-t border-stone-100">
               <span>Total</span>
-              <span class="text-brand">${formatCurrency(total)}</span>
+              <span class="text-brand">${formatMoney(total)}</span>
             </div>
           </div>
 
-          <!-- 5. ORDER SUBMISSION FORM -->
-          <form class="order-checkout-form space-y-3 pt-1">
-            <p class="text-xs font-extrabold uppercase tracking-wider text-stone-800">Checkout Details</p>
-
+          <form id="checkoutForm" class="space-y-3 border-t border-stone-200 pt-4">
             <div>
-              <label class="block text-xs font-semibold text-stone-700 mb-1">Full Name *</label>
+              <label class="block text-xs font-bold text-stone-700 mb-1">Your Name *</label>
               <input
                 type="text"
                 name="customerName"
                 required
-                placeholder="e.g., Bilal Ahmed"
-                class="w-full text-sm px-3 py-2.5 bg-white border border-stone-300 rounded-12 focus:outline-none focus:ring-2 focus:ring-brand focus:border-brand"
+                placeholder="e.g., Tariq Mahmood"
+                class="w-full text-sm border border-stone-300 rounded-12 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brand"
               />
             </div>
-
             <div>
-              <label class="block text-xs font-semibold text-stone-700 mb-1">Phone Number (for SMS updates) *</label>
+              <label class="block text-xs font-bold text-stone-700 mb-1">Phone Number *</label>
               <input
                 type="tel"
-                name="phone"
+                name="customerPhone"
                 required
-                placeholder="(512) 555-0142"
-                class="w-full text-sm px-3 py-2.5 bg-white border border-stone-300 rounded-12 focus:outline-none focus:ring-2 focus:ring-brand focus:border-brand"
+                placeholder="(512) 555-0148"
+                class="w-full text-sm border border-stone-300 rounded-12 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brand"
               />
             </div>
-
-            <div>
-              <label class="block text-xs font-semibold text-stone-700 mb-1">Pickup or Delivery Time *</label>
-              <select
-                name="fulfillment"
-                class="w-full text-sm px-3 py-2.5 bg-white border border-stone-300 rounded-12 focus:outline-none focus:ring-2 focus:ring-brand focus:border-brand"
-              >
-                <option value="Pickup — ASAP (20–30 mins)">Pickup — ASAP (20–30 mins)</option>
-                <option value="Pickup — In 45 mins">Pickup — In 45 mins</option>
-                <option value="Pickup — In 1 hour">Pickup — In 1 hour</option>
-                <option value="Local Austin Delivery — ASAP (40–55 mins)">Local Austin Delivery — ASAP (40–55 mins)</option>
-              </select>
-            </div>
-
-            <div>
-              <label class="block text-xs font-semibold text-stone-700 mb-1">Payment Preference</label>
-              <select
-                name="paymentNote"
-                class="w-full text-sm px-3 py-2.5 bg-white border border-stone-300 rounded-12 focus:outline-none focus:ring-2 focus:ring-brand focus:border-brand"
-              >
-                <option value="Pay at Pickup (Card / Cash / Apple Pay)">Pay at Pickup (Card / Cash / Apple Pay)</option>
-                <option value="Zelle / Venmo on Confirmation">Zelle / Venmo on Confirmation</option>
-                <option value="Pay Cash on Delivery">Pay Cash on Delivery</option>
-              </select>
-            </div>
-
+            ${
+              orderType === 'delivery'
+                ? `<div>
+                    <label class="block text-xs font-bold text-stone-700 mb-1">Delivery Address (Austin, TX) *</label>
+                    <input
+                      type="text"
+                      name="deliveryAddress"
+                      required
+                      placeholder="Street address, apt, ZIP"
+                      class="w-full text-sm border border-stone-300 rounded-12 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brand"
+                    />
+                  </div>`
+                : ''
+            }
             <button
               type="submit"
-              class="w-full py-3.5 px-5 bg-brand hover:bg-brand-dark active:scale-[0.99] text-white font-extrabold text-sm rounded-12 shadow-md shadow-brand/20 transition cursor-pointer"
+              class="w-full bg-brand hover:bg-brand-dark active:scale-[0.99] text-white font-extrabold py-3 px-4 rounded-12 text-sm shadow-md transition cursor-pointer"
             >
-              Place Order &bull; ${formatCurrency(total)}
+              Place ${orderType === 'delivery' ? 'Delivery' : 'Pickup'} Order &bull; ${formatMoney(total)}
             </button>
           </form>
         </div>
       `;
-    }
+    };
 
-    function bindCartEvents(containerEl) {
-      // Quantity +/- buttons
-      containerEl.querySelectorAll('.qty-btn').forEach((btn) => {
+    const bindCartEvents = (mountEl) => {
+      mountEl.querySelectorAll('[data-inc]').forEach((btn) => {
+        btn.addEventListener('click', () => addToCart(btn.dataset.inc));
+      });
+      mountEl.querySelectorAll('[data-dec]').forEach((btn) => {
+        btn.addEventListener('click', () => decrementCart(btn.dataset.dec));
+      });
+      mountEl.querySelectorAll('[data-note]').forEach((input) => {
+        input.addEventListener('input', () => updateItemNote(input.dataset.note, input.value));
+      });
+      mountEl.querySelectorAll('.order-type-btn').forEach((btn) => {
         btn.addEventListener('click', () => {
-          updateItemQty(btn.dataset.qtyKey, Number(btn.dataset.delta));
+          orderType = btn.dataset.ordertype;
+          syncAllUI();
         });
       });
-
-      // Clear cart
-      containerEl.querySelector('[data-action="clear-cart"]')?.addEventListener('click', () => {
+      mountEl.querySelector('#clearCartBtn')?.addEventListener('click', () => {
         cart = [];
-        renderCartUI();
+        syncAllUI();
       });
+      mountEl.querySelector('#startNewOrderBtn')?.addEventListener('click', () => {
+        lastOrderConfirmation = null;
+        syncAllUI();
+      });
+      mountEl.querySelector('#checkoutForm')?.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const formData = new FormData(e.target);
+        const customerName = String(formData.get('customerName') || '').trim();
+        const subtotal = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
+        const deliveryFee = orderType === 'delivery' ? DELIVERY_FEE : 0;
+        const total = subtotal + deliveryFee + (subtotal + deliveryFee) * TAX_RATE;
+        const ref = `512-${Math.floor(1000 + Math.random() * 9000)}`;
 
-      // Start new order after confirmation
-      containerEl.querySelector('[data-action="new-order"]')?.addEventListener('click', () => {
-        submittedOrder = null;
+        lastOrderConfirmation = {
+          ref,
+          customerName,
+          orderType,
+          total,
+        };
         cart = [];
-        renderCartUI();
+        showToast(`Order #${ref} submitted!`);
+        syncAllUI();
       });
+    };
 
-      // Checkout form submission
-      const form = containerEl.querySelector('.order-checkout-form');
-      if (form) {
-        form.addEventListener('submit', (e) => {
-          e.preventDefault();
-          const formData = new FormData(form);
-          const { subtotal, tax, total } = getCartTotals();
+    const renderCartMounts = () => {
+      const html = buildCartHTML();
+      const desktopMount = document.getElementById('desktopCartMount');
+      const drawerMount = document.getElementById('drawerCartMount');
 
-          // Generate readable 6-character order reference (e.g., 512-8492)
-          const randomDigits = Math.floor(1000 + Math.random() * 9000);
+      desktopMount.innerHTML = html;
+      drawerMount.innerHTML = html;
 
-          submittedOrder = {
-            refNumber: `512-${randomDigits}`,
-            customerName: formData.get('customerName').toString().trim(),
-            phone: formData.get('phone').toString().trim(),
-            fulfillment: formData.get('fulfillment').toString(),
-            paymentNote: formData.get('paymentNote').toString(),
-            items: [...cart],
-            subtotal,
-            tax,
-            total,
-          };
+      bindCartEvents(desktopMount);
+      bindCartEvents(drawerMount);
+    };
 
-          // Optional webhook/email payload placeholder ready for backend integration:
-          // console.log('Order Payload Ready for Webhook/Email:', submittedOrder);
+    const updateCartCounters = () => {
+      const totalQty = cart.reduce((sum, item) => sum + item.qty, 0);
+      const subtotal = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
+      const deliveryFee = cart.length > 0 && orderType === 'delivery' ? DELIVERY_FEE : 0;
+      const total = subtotal + deliveryFee + (subtotal + deliveryFee) * TAX_RATE;
 
-          cart = [];
-          renderCartUI();
-        });
-      }
-    }
+      document.getElementById('navCartCount').textContent = totalQty;
+      document.getElementById('mobileBarCount').textContent = totalQty;
+      document.getElementById('mobileBarTotal').textContent = formatMoney(total);
 
-    function renderCartUI() {
-      const { itemCount, total } = getCartTotals();
-
-      // Update Header Badge
-      navCartCountEl.textContent = itemCount;
-
-      // Update Mobile Bottom Bar
-      if (itemCount > 0 || submittedOrder) {
-        mobileBottomBarEl.classList.remove('hidden');
-        mobileBarCountEl.textContent = submittedOrder ? '✓' : itemCount;
-        mobileBarTotalEl.textContent = submittedOrder ? 'Order Confirmed' : formatCurrency(total);
+      const mobileBar = document.getElementById('mobileBottomBar');
+      if (totalQty > 0 || lastOrderConfirmation) {
+        mobileBar.classList.remove('hidden');
       } else {
-        mobileBottomBarEl.classList.add('hidden');
+        mobileBar.classList.add('hidden');
       }
+    };
 
-      // Render inside Desktop Panel & Mobile/Slide-over Drawer
-      const html = buildOrderPanelHTML();
-      desktopCartMountEl.innerHTML = html;
-      drawerCartMountEl.innerHTML = html;
+    const syncAllUI = () => {
+      renderMenu();
+      renderCartMounts();
+      updateCartCounters();
+    };
 
-      bindCartEvents(desktopCartMountEl);
-      bindCartEvents(drawerCartMountEl);
-    }
-
-    // -----------------------------------------------------------------------
-    // 8. DRAWER & SEARCH CONTROLS
-    // -----------------------------------------------------------------------
-    function openCartDrawer() {
-      cartDrawerOverlayEl.classList.remove('hidden');
+    const openDrawer = () => {
+      document.getElementById('cartDrawerOverlay').classList.remove('hidden');
       document.body.classList.add('overflow-hidden');
-    }
+    };
 
-    function closeCartDrawer() {
-      cartDrawerOverlayEl.classList.add('hidden');
+    const closeDrawer = () => {
+      document.getElementById('cartDrawerOverlay').classList.add('hidden');
       document.body.classList.remove('overflow-hidden');
-    }
+    };
 
-    document.getElementById('openCartBtn').addEventListener('click', openCartDrawer);
-    document.getElementById('mobileBarBtn').addEventListener('click', openCartDrawer);
-    document.getElementById('closeDrawerBtn').addEventListener('click', closeCartDrawer);
-    document.getElementById('cartDrawerBackdrop').addEventListener('click', closeCartDrawer);
+    document.getElementById('openCartBtn').addEventListener('click', openDrawer);
+    document.getElementById('mobileBarBtn').addEventListener('click', openDrawer);
+    document.getElementById('closeDrawerBtn').addEventListener('click', closeDrawer);
+    document.getElementById('cartDrawerBackdrop').addEventListener('click', closeDrawer);
 
-    menuSearchEl.addEventListener('input', (e) => {
+    document.getElementById('menuSearch').addEventListener('input', (e) => {
       searchQuery = e.target.value;
       renderMenu();
     });
 
-    // Initialize App
     document.getElementById('yearSpan').textContent = new Date().getFullYear();
+
     renderCategoryTabs();
-    renderMenu();
-    renderCartUI();
+    syncAllUI();
   </script>
 </body>
 </html>

@@ -50,9 +50,6 @@
       animation: modalPop 0.18s ease-out forwards;
     }
 
-    /* =====================================================================
-       THERMAL RECEIPT PRINT STYLES (80mm / Standard Printer Compatible)
-    ====================================================================== */
     #printable-receipt {
       display: none;
     }
@@ -61,12 +58,10 @@
       body * {
         visibility: hidden !important;
       }
-
       #printable-receipt,
       #printable-receipt * {
         visibility: visible !important;
       }
-
       #printable-receipt {
         display: block !important;
         position: fixed;
@@ -82,37 +77,31 @@
         line-height: 1.45;
         z-index: 99999;
       }
-
       .receipt-header {
         text-align: center;
         border-bottom: 1px dashed #000;
         padding-bottom: 8px;
         margin-bottom: 8px;
       }
-
       .receipt-row {
         display: flex;
         justify-content: space-between;
         gap: 8px;
         margin: 4px 0;
       }
-
       .receipt-sub {
         font-size: 11px;
         padding-left: 10px;
         color: #222;
       }
-
       .receipt-divider {
         border-top: 1px dashed #000;
         margin: 8px 0;
       }
-
       .receipt-total {
         font-weight: bold;
         font-size: 14px;
       }
-
       .receipt-footer {
         text-align: center;
         margin-top: 12px;
@@ -123,9 +112,7 @@
 </head>
 <body class="bg-stone-50 text-stone-900 antialiased selection:bg-brand selection:text-white">
 
-  <!-- =====================================================================
-       1. HEADER & STICKY NAVIGATION
-  ====================================================================== -->
+  <!-- 1. HEADER & STICKY NAVIGATION -->
   <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-stone-200 shadow-sm">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-3">
       <a href="#" class="flex items-center gap-2.5 group focus:outline-none">
@@ -188,9 +175,7 @@
     </div>
   </header>
 
-  <!-- =====================================================================
-       2. HERO SECTION
-  ====================================================================== -->
+  <!-- 2. HERO SECTION -->
   <section class="relative bg-stone-900 text-white overflow-hidden">
     <div class="absolute inset-0 bg-gradient-to-br from-stone-950 via-stone-900 to-orange-950/70"></div>
     <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 lg:py-20 grid lg:grid-cols-12 gap-8 items-center">
@@ -239,13 +224,14 @@
         <div class="grid grid-cols-2 gap-3">
           <button
             type="button"
-            data-zoom-src="Vertical Menu.png"
+            data-zoom-src="./Vertical%20Menu.png"
             data-zoom-title="512 Flame & Grill — Featured Menu"
             data-zoom-desc="Full Pakistani specialties, flame-grilled platters, wraps, burgers, and refreshments."
             class="hero-sheet-btn group relative aspect-[3/4] rounded-12 overflow-hidden bg-stone-800 border border-white/10 cursor-zoom-in"
           >
             <img
-              src="Vertical%20Menu.png"
+              src="./Vertical%20Menu.png"
+              onerror="this.onerror=null; this.src='./1.png';"
               alt="512 Flame & Grill Vertical Menu"
               class="w-full h-full object-cover group-hover:scale-105 transition duration-300"
             />
@@ -255,13 +241,14 @@
           </button>
           <button
             type="button"
-            data-zoom-src="Vertical Menu (2).png"
+            data-zoom-src="./Vertical%20Menu%20(2).png"
             data-zoom-title="512 Flame & Grill — Specials Menu"
             data-zoom-desc="Signature dishes, weekend specials, and house favorites from 512 Flame & Grill."
             class="hero-sheet-btn group relative aspect-[3/4] rounded-12 overflow-hidden bg-stone-800 border border-white/10 cursor-zoom-in"
           >
             <img
-              src="Vertical%20Menu%20(2).png"
+              src="./Vertical%20Menu%20(2).png"
+              onerror="this.onerror=null; this.src='./4.png';"
               alt="512 Flame & Grill Specials Menu"
               class="w-full h-full object-cover group-hover:scale-105 transition duration-300"
             />
@@ -274,9 +261,7 @@
     </div>
   </section>
 
-  <!-- =====================================================================
-       HOW TO ORDER STRIP
-  ====================================================================== -->
+  <!-- HOW TO ORDER STRIP -->
   <section id="how-to-order" class="bg-white border-b border-stone-200">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
       <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-6">
@@ -305,7 +290,322 @@
     </div>
   </section>
 
-  <!-- =====================================================================
-       3 & 4. MAIN CONTENT: INTERACTIVE PHOTO MENU + STICKY ORDER PANEL
-  ====================================================================== -->
-  <main id="menu" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8
+  <!-- 3 & 4. MAIN CONTENT: INTERACTIVE PHOTO MENU + STICKY ORDER PANEL -->
+  <main id="menu" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
+    <div class="lg:grid lg:grid-cols-12 lg:gap-8 items-start">
+
+      <div class="lg:col-span-8 space-y-6">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+          <div>
+            <span class="text-xs font-extrabold uppercase tracking-wider text-brand">100% Halal Menu</span>
+            <h2 class="text-2xl sm:text-3xl font-black text-stone-900 tracking-tight">Order Fresh Online</h2>
+          </div>
+          <div class="relative w-full sm:w-64">
+            <input
+              id="menuSearch"
+              type="search"
+              placeholder="Search biryani, burger, chai..."
+              class="w-full pl-9 pr-3.5 py-2.5 text-sm bg-white border border-stone-300 rounded-12 focus:outline-none focus:ring-2 focus:ring-brand focus:border-brand"
+            />
+            <svg class="w-4 h-4 text-stone-400 absolute left-3 top-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 11A6 6 0 115 11a6 6 0 0112 0z" />
+            </svg>
+          </div>
+        </div>
+
+        <div
+          id="categoryTabs"
+          class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1 sticky top-[101px] md:top-16 z-20 bg-stone-50/95 backdrop-blur py-2"
+        ></div>
+
+        <div id="menuContainer" class="space-y-10">
+          <div class="bg-white border border-stone-200 rounded-12 p-8 text-center text-sm text-stone-500">
+            Loading 512 Flame &amp; Grill menu...
+          </div>
+        </div>
+      </div>
+
+      <aside class="hidden lg:block lg:col-span-4 sticky top-20">
+        <div id="desktopCartMount" class="bg-white border border-stone-200 rounded-12 shadow-md overflow-hidden"></div>
+      </aside>
+
+    </div>
+  </main>
+
+  <!-- MOBILE STICKY BOTTOM CART BAR & SLIDE-OVER DRAWER -->
+  <div id="mobileBottomBar" class="lg:hidden fixed bottom-0 inset-x-0 z-30 p-3 bg-white/95 backdrop-blur border-t border-stone-200 shadow-lg hidden">
+    <button
+      id="mobileBarBtn"
+      type="button"
+      class="w-full bg-brand hover:bg-brand-dark text-white font-bold py-3.5 px-5 rounded-12 flex items-center justify-between shadow-md active:scale-[0.99] transition"
+    >
+      <span class="flex items-center gap-2">
+        <span id="mobileBarCount" class="bg-white text-brand text-xs font-black px-2 py-0.5 rounded-full">0</span>
+        <span>View Order &amp; Checkout</span>
+      </span>
+      <span id="mobileBarTotal" class="font-extrabold">$0.00</span>
+    </button>
+  </div>
+
+  <div id="cartDrawerOverlay" class="fixed inset-0 z-50 hidden" aria-modal="true" role="dialog">
+    <div id="cartDrawerBackdrop" class="fixed inset-0 bg-stone-950/60 backdrop-blur-xs transition-opacity"></div>
+    <div class="fixed inset-y-0 right-0 max-w-full flex pl-10">
+      <div class="w-screen max-w-md bg-white shadow-2xl flex flex-col h-full">
+        <div class="px-5 py-4 bg-stone-900 text-white flex items-center justify-between">
+          <div class="flex items-center gap-2">
+            <span class="w-2.5 h-2.5 rounded-full bg-brand"></span>
+            <h3 class="font-extrabold text-base tracking-tight">Your 512 Flame &amp; Grill Order</h3>
+          </div>
+          <button
+            id="closeDrawerBtn"
+            type="button"
+            class="p-1.5 rounded-lg text-stone-300 hover:text-white hover:bg-white/10 transition"
+            aria-label="Close Order Drawer"
+          >
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+        <div id="drawerCartMount" class="flex-1 overflow-y-auto"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TAP-TO-ZOOM DISH PHOTO PREVIEW MODAL -->
+  <div id="photoModalOverlay" class="fixed inset-0 z-50 hidden items-center justify-center p-4" aria-modal="true" role="dialog">
+    <div id="photoModalBackdrop" class="fixed inset-0 bg-stone-950/80 backdrop-blur-xs"></div>
+    <div class="relative z-10 bg-white rounded-12 max-w-lg w-full overflow-hidden shadow-2xl animate-modal-pop">
+      <button
+        id="closePhotoModalBtn"
+        type="button"
+        aria-label="Close dish preview"
+        class="absolute top-3 right-3 z-20 w-9 h-9 rounded-full bg-stone-900/80 hover:bg-stone-900 text-white flex items-center justify-center shadow-md cursor-pointer"
+      >
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+      <div class="max-h-[60vh] w-full bg-stone-900 overflow-hidden flex items-center justify-center">
+        <img id="modalDishImg" src="" onerror="this.onerror=null; this.src='./1.png';" alt="" class="w-full h-full object-contain max-h-[60vh]" />
+      </div>
+      <div class="p-5 space-y-2">
+        <div class="flex items-start justify-between gap-3">
+          <h3 id="modalDishTitle" class="text-xl font-black text-stone-900"></h3>
+          <span id="modalDishPrice" class="text-xl font-black text-brand shrink-0"></span>
+        </div>
+        <p id="modalDishDesc" class="text-sm text-stone-600 leading-relaxed"></p>
+        <div id="modalQuickAddWrap" class="pt-3">
+          <button
+            id="modalQuickAddBtn"
+            type="button"
+            class="w-full py-3 px-4 bg-brand hover:bg-brand-dark text-white font-extrabold text-sm rounded-12 shadow-sm transition cursor-pointer"
+          >
+            Add Item to Order
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- KITCHEN WEBHOOK / FORMSPREE CONFIGURATION MODAL -->
+  <div id="webhookModalOverlay" class="fixed inset-0 z-50 hidden items-center justify-center p-4" aria-modal="true" role="dialog">
+    <div id="webhookModalBackdrop" class="fixed inset-0 bg-stone-950/70 backdrop-blur-xs"></div>
+    <div class="relative z-10 bg-white rounded-12 max-w-md w-full p-5 sm:p-6 shadow-2xl space-y-4 animate-modal-pop">
+      <div class="flex items-center justify-between border-b border-stone-200 pb-3">
+        <div>
+          <h3 class="font-black text-base text-stone-900">Kitchen Notification Endpoint</h3>
+          <p class="text-xs text-stone-500">Connect Formspree, Zapier, Make, or Google Apps Script</p>
+        </div>
+        <button id="closeWebhookModalBtn" type="button" class="text-stone-400 hover:text-stone-800 p-1">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <form id="webhookConfigForm" class="space-y-3 text-xs">
+        <div>
+          <label class="block font-bold text-stone-700 mb-1">Webhook / Formspree POST URL</label>
+          <input
+            type="url"
+            id="webhookUrlInput"
+            placeholder="https://formspree.io/f/your-form-id"
+            class="w-full px-3 py-2.5 border border-stone-300 rounded-12 text-sm focus:outline-none focus:ring-2 focus:ring-brand"
+          />
+          <p class="text-[11px] text-stone-500 mt-1">
+            When set, every checkout sends a JSON POST payload directly to your kitchen inbox, Google Sheet, or SMS alert trigger. Leave blank for instant local demo mode.
+          </p>
+        </div>
+
+        <div class="flex items-center justify-end gap-2 pt-2">
+          <button
+            type="button"
+            id="clearWebhookBtn"
+            class="px-3.5 py-2 rounded-12 border border-stone-200 text-stone-600 font-bold hover:bg-stone-50 cursor-pointer"
+          >
+            Use Demo Mode
+          </button>
+          <button
+            type="submit"
+            class="px-4 py-2 rounded-12 bg-brand hover:bg-brand-dark text-white font-bold cursor-pointer"
+          >
+            Save Endpoint
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- 6. HOURS & LOCATION FOOTER -->
+  <footer id="hours-location" class="bg-stone-900 text-stone-300 border-t border-stone-800 pb-24 lg:pb-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 grid grid-cols-1 md:grid-cols-3 gap-8">
+      <div class="space-y-3">
+        <div class="flex items-center gap-2.5">
+          <div class="w-9 h-9 rounded-12 bg-brand flex items-center justify-center text-white font-black text-base">512</div>
+          <span class="font-extrabold text-lg text-white tracking-tight">512 FLAME &amp; GRILL</span>
+        </div>
+        <p class="text-sm text-stone-400 leading-relaxed">
+          100% Zabihah Halal Pakistani specialties, Mediterranean wraps, and flame-grilled burgers served hot and fresh.
+        </p>
+        <p class="text-xs font-bold text-emerald-400 uppercase tracking-wider">
+          100% Halal &bull; Freshly Prepared
+        </p>
+      </div>
+
+      <div class="space-y-3">
+        <h3 class="text-sm font-extrabold uppercase tracking-wider text-white">Operating Hours</h3>
+        <ul class="text-sm space-y-1.5 text-stone-400">
+          <li class="flex justify-between max-w-xs">
+            <span>Mon – Thu:</span>
+            <span class="text-white font-medium">11:00 AM – 10:00 PM</span>
+          </li>
+          <li class="flex justify-between max-w-xs">
+            <span>Fri – Sat:</span>
+            <span class="text-white font-medium">11:00 AM – 11:30 PM</span>
+          </li>
+          <li class="flex justify-between max-w-xs">
+            <span>Sunday:</span>
+            <span class="text-white font-medium">11:00 AM – 10:00 PM</span>
+          </li>
+        </ul>
+        <p class="text-xs text-brand font-semibold pt-1">
+          * Halwa Puri with Channa featured fresh on weekends!
+        </p>
+      </div>
+
+      <div class="space-y-3">
+        <h3 class="text-sm font-extrabold uppercase tracking-wider text-white">Pickup &amp; Contact</h3>
+        <p class="text-sm text-stone-400">
+          <strong class="text-white">512 Flame &amp; Grill Kitchen</strong><br />
+          Curbside Pickup &amp; Local Delivery Available
+        </p>
+        <div class="text-sm space-y-1">
+          <p>Phone: <a href="tel:+15125550199" class="text-brand hover:underline font-semibold">(512) 555-0199</a></p>
+          <p>Email: <a href="mailto:orders@512flameandgrill.com" class="text-brand hover:underline font-semibold">orders@512flameandgrill.com</a></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 border-t border-stone-800 text-xs text-stone-500 flex flex-col sm:flex-row justify-between gap-2">
+      <span>&copy; <span id="yearSpan"></span> 512 Flame &amp; Grill. All rights reserved.</span>
+      <span>Prices &amp; availability subject to change. Tax estimated at 8.25%.</span>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div
+    id="toast"
+    class="fixed bottom-20 lg:bottom-6 left-1/2 -translate-x-1/2 z-50 bg-stone-900 text-white text-xs sm:text-sm font-semibold px-4 py-2.5 rounded-12 shadow-xl border border-stone-700 flex items-center gap-2 opacity-0 pointer-events-none transition-opacity duration-200"
+  >
+    <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+    <span id="toastMsg">Added to order</span>
+  </div>
+
+  <!-- Hidden Printable Thermal Receipt Container -->
+  <div id="printable-receipt"></div>
+
+  <script>
+    const DEFAULT_WEBHOOK_URL = '';
+
+    const STORAGE_KEYS = {
+      CART: '512_fg_cart_v5',
+      PROMO: '512_fg_promo_v5',
+      WEBHOOK: '512_fg_webhook_url_v5',
+    };
+
+    const TAX_RATE = 0.0825;
+
+    const PROMO_CODES = {
+      HALAL10: { code: 'HALAL10', discountPct: 0.10, label: '10% Off Pickup / Online Special' },
+      FLAME15: { code: 'FLAME15', discountPct: 0.15, label: '15% Off VIP Order' },
+      WELCOME5: { code: 'WELCOME5', flatOff: 5.00, minSubtotal: 25.00, label: '$5.00 Off Orders $25+' },
+    };
+
+    const SPICE_LEVELS = ['Mild', 'Medium', 'Spicy', 'Extra Desi Hot'];
+
+    const COMBO_UPGRADES = [
+      { id: 'none', label: 'Item Only', addPrice: 0 },
+      { id: 'fries-drink', label: '+ Fries & Soda (+$3.99)', addPrice: 3.99 },
+      { id: 'mango-lassi', label: '+ Mango Lassi (+$4.99)', addPrice: 4.99 },
+      { id: 'karak-chai', label: '+ Karak Chai (+$2.99)', addPrice: 2.99 },
+    ];
+
+    const repoImg = (filename) => './' + encodeURI(filename);
+
+    const DISH_CROPS = {
+      saag: { src: repoImg('1.png'), pos: '25% 23%', scale: 1.45 },
+      halwaPuri: { src: repoImg('1.png'), pos: '75% 23%', scale: 1.45 },
+      beefPulao: { src: repoImg('4.png'), pos: '28% 36%', scale: 1.4 },
+      chickenBiryani: { src: repoImg('1.png'), pos: '75% 43%', scale: 1.45 },
+      muttonBiryani: { src: repoImg('1.png'), pos: '25% 63%', scale: 1.45 },
+      dalChawal: { src: repoImg('1.png'), pos: '75% 63%', scale: 1.45 },
+      chickenKarahi: { src: repoImg('1.png'), pos: '25% 83%', scale: 1.45 },
+      muttonKarahi: { src: repoImg('4.png'), pos: '72% 36%', scale: 1.4 },
+
+      beefGyroWrap: { src: repoImg('Full Gyro & Shawarma Menu (2).png'), pos: '28% 28%', scale: 1.45 },
+      beefShawarmaWrap: { src: repoImg('Full Gyro & Shawarma Menu (2).png'), pos: '72% 28%', scale: 1.45 },
+      lambBeefShawarmaWrap: { src: repoImg('Full Gyro & Shawarma Menu (2).png'), pos: '28% 65%', scale: 1.45 },
+      lambBeefGyroPlate: { src: repoImg('Full Gyro & Shawarma Menu (2).png'), pos: '72% 65%', scale: 1.45 },
+      chickenShawarmaPlate: { src: repoImg('Full Gyro & Shawarma Menu (3).png'), pos: '50% 42%', scale: 1.15 },
+      chickenShawarmaWrap: { src: repoImg('Full Gyro & Shawarma Menu.png'), pos: '50% 42%', scale: 1.15 },
+      beefGyroPlate: { src: repoImg('Full Gyro & Shawarma Menu (2).png'), pos: '72% 65%', scale: 1.45 },
+
+      chickenTikkaPlate: { src: repoImg('4.png'), pos: '28% 72%', scale: 1.4 },
+      chickenTikkaRice: { src: repoImg('5.png'), pos: '73% 42%', scale: 1.4 },
+      chickenTikkaWrap: { src: repoImg('Full Gyro & Shawarma Menu (2).png'), pos: '28% 65%', scale: 1.45 },
+      chickenTikkaParathaRoll: { src: repoImg('Bread & Paratha Menu.png'), pos: '75% 24%', scale: 1.35 },
+      chickenAlfredoPasta: { src: repoImg('Pasta & Spaghetti House Specials.png'), pos: '50% 45%', scale: 1.15 },
+
+      classicBeefBurger: { src: repoImg('15.png'), pos: '27% 41%', scale: 1.4 },
+      doubleBeefBurger: { src: repoImg('15.png'), pos: '27% 74%', scale: 1.4 },
+      chickenPattyBurger: { src: repoImg('15.png'), pos: '72% 41%', scale: 1.4 },
+      crispyChickenSandwich: { src: repoImg('15.png'), pos: '72% 74%', scale: 1.4 },
+      crispyChickenBurger: { src: repoImg('Burger Menu.png'), pos: '50% 55%', scale: 1.1 },
+
+      greekFries: { src: repoImg('Fries_ Crispy & Loaded.png'), pos: '73% 31%', scale: 1.35 },
+      chickenCheeseFries: { src: repoImg('Fries_ Crispy & Loaded.png'), pos: '27% 55%', scale: 1.35 },
+      beefLoadedFries: { src: repoImg('Fries_ Crispy & Loaded.png'), pos: '73% 79%', scale: 1.35 },
+
+      frenchOmelette: { src: repoImg('6.png'), pos: '26% 32%', scale: 1.4 },
+      chickenOmelette: { src: repoImg('6.png'), pos: '73% 32%', scale: 1.4 },
+      twoHalfFriedEggs: { src: repoImg('6.png'), pos: '26% 71%', scale: 1.4 },
+      eggSandwich: { src: repoImg('6.png'), pos: '73% 71%', scale: 1.4 },
+
+      paratha: { src: repoImg('Bread & Paratha Menu.png'), pos: '75% 24%', scale: 1.4 },
+      cheeseParatha: { src: repoImg('Bread & Paratha Menu.png'), pos: '26% 41%', scale: 1.4 },
+      makkiKiRoti: { src: repoImg('Bread & Paratha Menu.png'), pos: '75% 56%', scale: 1.4 },
+
+      lassiDrinks: { src: repoImg('Lassi & Drinks Refreshments.png'), pos: '50% 45%', scale: 1.1 },
+    };
+
+    const MENU_CATEGORIES = [
+      {
+        id: 'pakistani',
+        name: 'Pakistani Specialties',
+        subtitle: 'Traditional flavors • Modern table',
+        items: [
+          { id: 'sarson-saag', name: 'Sarson ka Saag with Makki ki Roti', price: 14.99, badge: 'Traditional', crop: DISH_CROPS.saag, hasSpice: true, hasCombo: true, description: 'Slow-cooked mustard greens finished with butter, served with traditional golden cornmeal flatbread.' },
+          { id: 'halwa-puri', name: 'Halwa Puri with Channa', price: 12.99, badge: 'Weekend Favorite', crop: DISH_CROPS.halwaPuri, hasSpice: true, hasCombo: true, description: 'Golden, puffed fried puris served hot with sweet semolina halwa and savory spiced chickpea curry.' },
+          { id: 'beef-pulao', name: 'Beef Pulao', price: 16.99, badge: 'Signature', crop: DISH_CROPS.beefPulao, hasSpice: true, hasCombo: true, description: 'Fragrant long-grain basmati rice cooked in rich, aromatic beef bone broth with tender beef pieces.' },
+          { id: 'chicken-biryani', name: 'Chicken Biryani', price: 15.99, badge: 'Popular', crop: DISH_CROPS.chickenBiryani, hasSpice: true, has

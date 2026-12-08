@@ -88,7 +88,7 @@
       </a>
 
       <nav class="hidden md:flex items-center gap-7 text-sm font-semibold text-stone-700">
-        <a href="#menu" class="hover:text-brand transition">Menu</a>
+        <a href="#menu" class="hover:text-brand transition">Full Menu</a>
         <a href="#catering" class="hover:text-brand transition">Catering</a>
         <a href="#hours-location" class="hover:text-brand transition">Hours &amp; Location</a>
       </nav>
@@ -107,7 +107,7 @@
     </div>
 
     <div class="md:hidden border-t border-stone-100 bg-white px-4 py-2 flex items-center justify-around text-xs font-semibold text-stone-700">
-      <a href="#menu" class="py-1 hover:text-brand">Menu</a>
+      <a href="#menu" class="py-1 hover:text-brand">Full Menu</a>
       <span class="text-stone-300">|</span>
       <a href="#catering" class="py-1 hover:text-brand">Catering</a>
       <span class="text-stone-300">|</span>
@@ -132,7 +132,7 @@
         </p>
         <div class="pt-2 flex flex-wrap items-center gap-3.5">
           <a href="#menu" class="inline-flex items-center justify-center gap-2 bg-brand hover:bg-brand-dark text-white font-bold text-base px-6 py-3.5 rounded-12 shadow-lg transition">
-            Order Fresh Now
+            Explore Full Menu
           </a>
           <a href="#catering" class="inline-flex items-center justify-center bg-white/10 hover:bg-white/15 border border-white/20 text-white font-semibold text-base px-5 py-3.5 rounded-12 transition">
             Event Catering Trays
@@ -157,13 +157,13 @@
     </div>
   </section>
 
-  <!-- INTERACTIVE MENU + ORDER CART -->
+  <!-- FULL INTERACTIVE MENU + ORDER CART -->
   <main id="menu" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
     <div class="lg:grid lg:grid-cols-12 lg:gap-8 items-start">
       <div class="lg:col-span-8 space-y-6">
         <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
           <div>
-            <span class="text-xs font-extrabold uppercase tracking-wider text-brand">100% Halal Menu</span>
+            <span class="text-xs font-extrabold uppercase tracking-wider text-brand">100% Zabihah Halal Full Menu</span>
             <h2 class="text-2xl sm:text-3xl font-black text-stone-900 tracking-tight">Order Fresh Online</h2>
           </div>
           <div class="relative w-full sm:w-64">
@@ -286,6 +286,9 @@
     </div>
   </div>
 
+  <!-- HIDDEN FILE PICKER FOR MANUAL PHOTO UPLOAD PREVIEW -->
+  <input id="manualPhotoInput" type="file" accept="image/*" class="hidden" />
+
   <!-- FOOTER -->
   <footer id="hours-location" class="bg-stone-950 text-stone-300 border-t border-stone-800 pb-24 lg:pb-12">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 grid grid-cols-1 md:grid-cols-3 gap-8">
@@ -341,21 +344,174 @@
     const RAW_BASE = 'https://raw.githubusercontent.com/Malika1214/512-Flame-N-grill/main/';
     const imgUrl = (filename) => RAW_BASE + encodeURIComponent(filename);
 
+    const GEM_1 = imgUrl('Gemini_Generated_Image_30vnv930vnv930vn.png');
+    const GEM_2 = imgUrl('Gemini_Generated_Image_30vnv930vnv930vn-2.png');
+    const GEM_3 = imgUrl('Gemini_Generated_Image_30vnv930vnv930vn-3.png');
+    const GEM_4 = imgUrl('Gemini_Generated_Image_30vnv930vnv930vn-4.png');
+
     const MENU_CATEGORIES = [
       {
         id: 'pakistani',
         name: 'Pakistani Specialties',
         subtitle: 'Traditional flavors • Modern table',
         items: [
-          { id: 'sarson-saag', name: 'Sarson ka Saag with Makki ki Roti', price: 14.99, badge: 'Traditional', img: imgUrl('saag and makai ki rooti.png'), description: 'Mustard greens with traditional corn bread.' },
-          { id: 'halwa-puri', name: 'Halwa Puri with Channa', price: 15.99, badge: 'Popular', img: imgUrl('1.png'), description: 'Puffy fried puris, sweet halwa & chickpea curry.' },
-          { id: 'beef-pulao', name: 'Beef Pulao', price: 18.99, badge: 'Signature', img: imgUrl('4.png'), description: 'Fragrant basmati rice cooked in rich beef bone broth.' },
-          { id: 'chicken-biryani', name: 'Chicken Biryani', price: 16.99, badge: 'Best Seller', img: imgUrl('chicken biryani.png'), description: 'Aromatic saffron-layered basmati rice & spiced chicken.' },
-          { id: 'mutton-pulao', name: 'Mutton Pulao', price: 19.99, img: imgUrl('1.png'), description: 'Premium tender mutton in spiced basmati rice.' },
-          { id: 'dal-chawal', name: 'Dal Chawal', price: 10.99, badge: 'Vegetarian', img: imgUrl('daal chawaal.png'), description: 'Cumin & garlic yellow lentils over basmati rice.' },
-          { id: 'chicken-karahi', name: 'Chicken Karahi', price: 17.99, badge: 'Wok-Cooked', img: imgUrl('chicken karahi.png'), description: 'Wok-cooked chicken with fresh tomatoes, ginger & chilies.' },
-          { id: 'mutton-karahi', name: 'Mutton Karahi', price: 22.99, badge: 'Chef Special', img: imgUrl('4.png'), description: 'Tender goat/mutton simmered in rich tomato gravy.' },
-          { id: 'butter-chicken-rice', name: 'Butter Chicken and Rice', price: 16.99, badge: 'Weekend Favorite', img: imgUrl('4.png'), description: 'Creamy spiced tomato butter chicken served over fragrant white basmati rice.' }
+          {
+            id: 'sarson-saag',
+            name: 'Sarson ka Saag with Makki ki Roti',
+            price: 14.99,
+            badge: 'Traditional',
+            img: imgUrl('saag and makai ki rooti.png'),
+            fallbackImg: imgUrl('makaii ki roti.png'),
+            description: 'Mustard greens with traditional corn bread.'
+          },
+          {
+            id: 'halwa-puri',
+            name: 'Halwa Puri with Channa',
+            price: 15.99,
+            badge: 'Popular',
+            img: imgUrl('halwa puri.png'),
+            fallbackImg: imgUrl('1.png'),
+            description: 'Puffy fried puris, sweet halwa & chickpea curry.'
+          },
+          {
+            id: 'beef-pulao',
+            name: 'Beef Pulao',
+            price: 18.99,
+            badge: 'Signature',
+            img: imgUrl('beef pulao.png'),
+            fallbackImg: GEM_2,
+            description: 'Fragrant basmati rice cooked in rich beef bone broth.'
+          },
+          {
+            id: 'chicken-biryani',
+            name: 'Chicken Biryani',
+            price: 16.99,
+            badge: 'Best Seller',
+            img: imgUrl('chicken biryani.png'),
+            fallbackImg: imgUrl('1.png'),
+            description: 'Aromatic saffron-layered basmati rice & spiced chicken.'
+          },
+          {
+            id: 'mutton-pulao',
+            name: 'Mutton Pulao',
+            price: 19.99,
+            img: imgUrl('mutton pulao.png'),
+            fallbackImg: imgUrl('chicken biryani.png'),
+            description: 'Premium tender mutton in spiced basmati rice.'
+          },
+          {
+            id: 'dal-chawal',
+            name: 'Dal Chawal',
+            price: 10.99,
+            badge: 'Vegetarian',
+            img: imgUrl('daal chawaal.png'),
+            fallbackImg: imgUrl('1.png'),
+            description: 'Cumin & garlic yellow lentils over basmati rice.'
+          },
+          {
+            id: 'chicken-karahi',
+            name: 'Chicken Karahi',
+            price: 17.99,
+            badge: 'Wok-Cooked',
+            img: imgUrl('chicken karahi.png'),
+            fallbackImg: imgUrl('1.png'),
+            description: 'Wok-cooked chicken with fresh tomatoes, ginger & chilies.'
+          },
+          {
+            id: 'mutton-karahi',
+            name: 'Mutton Karahi',
+            price: 22.99,
+            badge: 'Chef Special',
+            img: imgUrl('mutton karahi.png'),
+            fallbackImg: GEM_1,
+            description: 'Tender goat/mutton simmered in rich tomato gravy.'
+          }
+        ]
+      },
+      {
+        id: 'weekend-specials',
+        name: 'Signature Weekend Specials (Fri–Sun)',
+        subtitle: 'Served Friday, Saturday & Sunday',
+        items: [
+          {
+            id: 'wknd-beef-pulao',
+            name: 'Weekend Beef Pulao',
+            price: 18.99,
+            badge: 'Fri–Sun Special',
+            img: imgUrl('beef pulao.png'),
+            fallbackImg: GEM_2,
+            description: 'Signature weekend aromatic beef pulao cooked with whole spices & tender halal beef.'
+          },
+          {
+            id: 'wknd-mutton-karahi',
+            name: 'Weekend Mutton Karahi',
+            price: 22.99,
+            badge: 'Fri–Sun Special',
+            img: imgUrl('mutton karahi.png'),
+            fallbackImg: GEM_1,
+            description: 'Slow-simmered weekend goat/mutton karahi with fresh tomatoes, ginger & green chilies.'
+          },
+          {
+            id: 'wknd-chicken-tikka-biryani',
+            name: 'Chicken Tikka Biryani',
+            price: 17.99,
+            badge: 'Fri–Sun Special',
+            img: imgUrl('chicken biryani.png'),
+            fallbackImg: GEM_3,
+            description: 'Smoky flame-grilled chicken tikka layered into saffron-spiced basmati biryani.'
+          },
+          {
+            id: 'wknd-butter-chicken-rice',
+            name: 'Butter Chicken and Rice',
+            price: 16.99,
+            badge: 'Fri–Sun Special',
+            img: imgUrl('butter chicken.png'),
+            fallbackImg: GEM_4,
+            description: 'Creamy spiced tomato butter chicken served over fragrant white basmati rice.'
+          }
+        ]
+      },
+      {
+        id: 'winter-specials',
+        name: 'Winter Specials',
+        subtitle: 'Warm bowls • Fiery plates • Comfort food',
+        items: [
+          {
+            id: 'winter-chicken-corn-soup',
+            name: 'Winter Chicken Corn Soup',
+            price: 6.99,
+            badge: 'Warm Bowl',
+            img: imgUrl('chicken corn soup.png'),
+            fallbackImg: GEM_1,
+            description: 'Classic comforting broth simmered with shredded chicken, sweet corn kernels, and egg ribbons.'
+          },
+          {
+            id: 'winter-chicken-tikka-rice',
+            name: 'Chicken Tikka with Rice',
+            price: 16.99,
+            badge: 'Fiery Plate',
+            img: imgUrl('chicken tikka with rice.png'),
+            fallbackImg: GEM_2,
+            description: 'Smoky flame-grilled chicken tikka served over seasoned basmati rice with house sauce.'
+          },
+          {
+            id: 'winter-mix-pakora',
+            name: 'Winter Mix Pakora',
+            price: 7.99,
+            badge: 'Comfort Food',
+            img: imgUrl('mix pakora.png'),
+            fallbackImg: GEM_3,
+            description: 'Crispy golden chickpea-battered potato, onion, and spinach fritters served with chutney.'
+          },
+          {
+            id: 'winter-chicken-veg-spaghetti',
+            name: 'Chicken Veg Spaghetti',
+            price: 13.99,
+            badge: 'Fiery Plate',
+            img: imgUrl('chicken spaghetti.png'),
+            fallbackImg: GEM_4,
+            description: 'Fiery spiced spaghetti tossed with tender chicken strips, peppers, and signature chili sauce.'
+          }
         ]
       },
       {
@@ -363,10 +519,41 @@
         name: 'Chicken Tikka',
         subtitle: 'Smoky flame-grilled leg quarters & wraps',
         items: [
-          { id: 'single-chicken-tikka-plate', name: 'Single Chicken Tikka Plate', price: 11.99, badge: 'Flame-Grilled', img: imgUrl('5.png'), description: 'Grilled chicken leg quarter with rice & mint chutney.' },
-          { id: 'double-chicken-tikka-rice', name: 'Double Chicken Tikka with Rice', price: 16.99, badge: 'Hearty Pick', img: imgUrl('5.png'), description: 'Smoky grilled tikka over basmati rice with house sauce.' },
-          { id: 'chicken-tikka-wrap', name: 'Chicken Tikka Wrap', price: 10.99, img: imgUrl('chickn tikka wrap .png'), description: 'Boneless tikka in warm bread with onions & mint sauce.' },
-          { id: 'chicken-tikka-paratha-roll', name: 'Chicken Tikka Paratha Roll', price: 9.99, badge: 'Street Classic', img: imgUrl('paratha.png'), description: 'Tikka in crispy, buttery paratha with chutney.' }
+          {
+            id: 'single-chicken-tikka-plate',
+            name: 'Single Chicken Tikka Plate',
+            price: 11.99,
+            badge: 'Flame-Grilled',
+            img: imgUrl('chicken tikka leg quarter.png'),
+            fallbackImg: GEM_2,
+            description: 'Grilled chicken leg quarter with rice & mint chutney.'
+          },
+          {
+            id: 'double-chicken-tikka-rice',
+            name: 'Double Chicken Tikka with Rice',
+            price: 16.99,
+            badge: 'Hearty Pick',
+            img: imgUrl('chicken tikka with rice.png'),
+            fallbackImg: imgUrl('chicken biryani.png'),
+            description: 'Smoky grilled tikka over basmati rice with house sauce.'
+          },
+          {
+            id: 'chicken-tikka-wrap',
+            name: 'Chicken Tikka Wrap',
+            price: 10.99,
+            img: imgUrl('chickn tikka wrap .png'),
+            fallbackImg: imgUrl('chickne sharwama.png'),
+            description: 'Boneless tikka in warm bread with onions & mint sauce.'
+          },
+          {
+            id: 'chicken-tikka-paratha-roll',
+            name: 'Chicken Tikka Paratha Roll',
+            price: 9.99,
+            badge: 'Street Classic',
+            img: imgUrl('chicken tikka paratha roll.png'),
+            fallbackImg: imgUrl('paratha.png'),
+            description: 'Tikka in crispy, buttery paratha with chutney.'
+          }
         ]
       },
       {
@@ -374,12 +561,64 @@
         name: 'Shawarma & Gyro',
         subtitle: 'Spit-roasted meats • Warm pita & basmati platters',
         items: [
-          { id: 'arabic-chicken-shawarma-plate', name: 'Arabic Chicken Shawarma Plate', price: 14.99, badge: 'Popular', img: imgUrl('chicken gyro plate.png'), description: 'Marinated spit-roasted chicken served over seasoned basmati rice with pita, hummus, salad & garlic sauce.' },
-          { id: 'arabic-chicken-shawarma-wrap', name: 'Arabic Chicken Shawarma Wrap', price: 11.99, img: imgUrl('chickne sharwama.png'), description: 'Tender shaved chicken shawarma rolled in warm flatbread with pickles & creamy garlic sauce.' },
-          { id: 'beef-shawarma-wrap', name: 'Beef Shawarma Wrap', price: 12.99, img: imgUrl('Full Gyro & Shawarma Menu (2).png'), description: 'Spiced roasted beef shaved off the spit and wrapped with tahini, pickles, and fresh herbs.' },
-          { id: 'lamb-beef-shawarma-wrap', name: 'Lamb & Beef Shawarma Wrap', price: 12.99, badge: 'Chef Pick', img: imgUrl('Full Gyro & Shawarma Menu.png'), description: 'Rich blend of spit-roasted lamb and beef rolled in warm flatbread with garlic and tahini sauces.' },
-          { id: 'beef-gyro-plate', name: 'Beef Gyro Plate', price: 15.99, img: imgUrl('beef gyro plate.png'), description: 'Seasoned carved beef gyro platter with yellow basmati rice, crisp salad, and cool tzatziki.' },
-          { id: 'lamb-beef-gyro-plate', name: 'Lamb & Beef Gyro Plate', price: 15.99, img: imgUrl('beef and lamb gyro plate.png'), description: 'Generous platter of carved lamb and beef gyro with basmati rice, pita bread, and tzatziki.' }
+          {
+            id: 'arabic-chicken-shawarma-plate',
+            name: 'Arabic Chicken Shawarma Plate',
+            price: 14.99,
+            badge: 'Popular',
+            img: imgUrl('chicken gyro plate.png'),
+            fallbackImg: imgUrl('beef gyro plate.png'),
+            description: 'Marinated spit-roasted chicken served over seasoned basmati rice with pita, hummus, salad & garlic sauce.'
+          },
+          {
+            id: 'arabic-chicken-shawarma-wrap',
+            name: 'Arabic Chicken Shawarma Wrap',
+            price: 11.99,
+            img: imgUrl('chickne sharwama.png'),
+            fallbackImg: imgUrl('chickn tikka wrap .png'),
+            description: 'Tender shaved chicken shawarma rolled in warm flatbread with pickles & creamy garlic sauce.'
+          },
+          {
+            id: 'beef-gyro-wrap',
+            name: 'Beef Gyro Wrap',
+            price: 12.99,
+            img: imgUrl('beef shawarma wrap.png'),
+            fallbackImg: imgUrl('chickne sharwama.png'),
+            description: 'Warm pita filled with seasoned beef gyro slices, tomatoes, onions, and cool tzatziki sauce.'
+          },
+          {
+            id: 'beef-shawarma-wrap',
+            name: 'Beef Shawarma Wrap',
+            price: 12.99,
+            img: imgUrl('beef shawarma wrap.png'),
+            fallbackImg: imgUrl('chickne sharwama.png'),
+            description: 'Spiced roasted beef shaved off the spit and wrapped with tahini, pickles, and fresh herbs.'
+          },
+          {
+            id: 'lamb-beef-shawarma-wrap',
+            name: 'Lamb & Beef Shawarma Wrap',
+            price: 12.99,
+            badge: 'Chef Pick',
+            img: imgUrl('lamb beef shawarma wrap.png'),
+            fallbackImg: imgUrl('chickne sharwama.png'),
+            description: 'Rich blend of spit-roasted lamb and beef rolled in warm flatbread with garlic and tahini sauces.'
+          },
+          {
+            id: 'beef-gyro-plate',
+            name: 'Beef Gyro Plate',
+            price: 15.99,
+            img: imgUrl('beef gyro plate.png'),
+            fallbackImg: imgUrl('beef and lamb gyro plate.png'),
+            description: 'Seasoned carved beef gyro platter with yellow basmati rice, crisp salad, and cool tzatziki.'
+          },
+          {
+            id: 'lamb-beef-gyro-plate',
+            name: 'Lamb & Beef Gyro Plate',
+            price: 15.99,
+            img: imgUrl('beef and lamb gyro plate.png'),
+            fallbackImg: imgUrl('beef gyro plate.png'),
+            description: 'Generous platter of carved lamb and beef gyro with basmati rice, pita bread, and tzatziki.'
+          }
         ]
       },
       {
@@ -387,10 +626,58 @@
         name: 'Burgers & Sandwiches',
         subtitle: '100% Halal flame-seared patties & crispy chicken',
         items: [
-          { id: 'classic-beef-cheeseburger', name: 'Classic Beef Cheeseburger', price: 11.99, badge: 'Best Seller', img: imgUrl('beef burger .png'), description: 'A juicy grilled beef patty topped with fresh lettuce, tomato, onion, and melted cheddar cheese.' },
-          { id: 'beef-double-patty-burger', name: 'Beef Double Patty Burger', price: 15.99, badge: 'Hungry Pick', img: imgUrl('double patty burger.png'), description: 'Two juicy flame-grilled beef patties stacked with double cheddar cheese, pickles, and house sauce.' },
-          { id: 'chicken-patty-burger', name: 'Chicken Patty Burger', price: 10.99, img: imgUrl('chicken patty burger.png'), description: 'Seasoned grilled chicken patty topped with crisp lettuce, fresh tomato, and onions on a toasted bun.' },
-          { id: 'crispy-chicken-burger', name: 'Crispy Chicken Burger', price: 12.99, badge: 'Crunchy', img: imgUrl('crispy chicken burger.png'), description: 'Crispy spiced chicken fillet topped with melted cheese, lettuce, and zesty house burger sauce.' }
+          {
+            id: 'classic-beef-burger',
+            name: 'Classic Beef Burger',
+            price: 10.99,
+            img: imgUrl('beef burger .png'),
+            fallbackImg: imgUrl('double patty burger.png'),
+            description: 'A juicy grilled beef patty topped with fresh lettuce, tomato, onion, and cheddar cheese.'
+          },
+          {
+            id: 'classic-beef-cheeseburger',
+            name: 'Cheeseburger',
+            price: 11.99,
+            badge: 'Best Seller',
+            img: imgUrl('beef burger .png'),
+            fallbackImg: imgUrl('double patty burger.png'),
+            description: 'A perfectly seasoned beef patty layered with melted cheddar cheese, crisp lettuce, and fresh tomato.'
+          },
+          {
+            id: 'beef-double-patty-burger',
+            name: 'Double Beef Burger',
+            price: 15.99,
+            badge: 'Hungry Pick',
+            img: imgUrl('double patty burger.png'),
+            fallbackImg: imgUrl('beef burger .png'),
+            description: 'Two juicy flame-grilled beef patties stacked with double cheddar cheese, pickles, and fresh vegetables.'
+          },
+          {
+            id: 'special-chapli-kabab-burger',
+            name: 'Special Chapli Kabab Burger',
+            price: 13.99,
+            badge: 'Desi Smash',
+            img: imgUrl('beef burger .png'),
+            fallbackImg: imgUrl('double patty burger.png'),
+            description: 'A juicy spiced beef patty smothered in smoky BBQ sauce, topped with melted cheese and caramelized onions.'
+          },
+          {
+            id: 'chicken-patty-burger',
+            name: 'Chicken Patty Burger',
+            price: 10.99,
+            img: imgUrl('chicken patty burger.png'),
+            fallbackImg: imgUrl('crispy chicken burger.png'),
+            description: 'Seasoned grilled chicken patty topped with crisp lettuce, fresh tomato, and onions on a toasted bun.'
+          },
+          {
+            id: 'crispy-chicken-burger',
+            name: 'Crispy Chicken Burger',
+            price: 12.99,
+            badge: 'Crunchy',
+            img: imgUrl('crispy chicken burger.png'),
+            fallbackImg: imgUrl('chicken patty burger.png'),
+            description: 'Crispy spiced chicken fillet topped with melted cheese, lettuce, and zesty house burger sauce.'
+          }
         ]
       },
       {
@@ -398,12 +685,58 @@
         name: 'Soups, Pakora & Fries',
         subtitle: 'Warm bowls • Crispy fritters • Loaded fries',
         items: [
-          { id: 'chicken-corn-soup', name: 'Chicken Corn Soup', price: 6.99, badge: 'Warm Bowl', img: imgUrl('5.png'), description: 'Classic comforting broth simmered with shredded chicken, sweet corn kernels, and egg ribbons.' },
-          { id: 'veg-soup', name: 'Veg Soup', price: 5.99, badge: 'Vegetarian', img: imgUrl('5.png'), description: 'Hearty, warming vegetable broth loaded with fresh garden vegetables and mild aromatic spices.' },
-          { id: 'mix-pakora', name: 'Mix Pakora', price: 7.99, badge: 'Crispy', img: imgUrl('5.png'), description: 'Crispy golden chickpea-battered potato, onion, and spinach fritters served with green chutney.' },
-          { id: 'greek-fries', name: 'Greek Fries', price: 6.99, img: imgUrl('greek fries.png'), description: 'Golden fries tossed with oregano, garlic, crumbled feta cheese, and a drizzle of creamy herb dressing.' },
-          { id: 'chicken-cheese-loaded-fries', name: 'Chicken & Cheese Loaded Fries', price: 9.99, badge: 'Fan Favorite', img: imgUrl('Fries_ Crispy & Loaded.png'), description: 'Crispy fries piled high with seasoned grilled chicken, melted cheese sauce, and jalapeños.' },
-          { id: 'beef-loaded-fries', name: 'Beef Loaded Fries', price: 10.99, img: imgUrl('Fries_ Crispy & Loaded.png'), description: 'Seasoned fries topped with savory spiced beef, warm cheddar sauce, and signature house drizzle.' }
+          {
+            id: 'chicken-corn-soup',
+            name: 'Chicken Corn Soup',
+            price: 6.99,
+            badge: 'Warm Bowl',
+            img: imgUrl('chicken corn soup.png'),
+            fallbackImg: GEM_1,
+            description: 'Classic comforting broth simmered with shredded chicken, sweet corn kernels, and egg ribbons.'
+          },
+          {
+            id: 'veg-soup',
+            name: 'Veg Soup',
+            price: 5.99,
+            badge: 'Vegetarian',
+            img: imgUrl('veg soup.png'),
+            fallbackImg: GEM_1,
+            description: 'Hearty, warming vegetable broth loaded with fresh garden vegetables and mild aromatic spices.'
+          },
+          {
+            id: 'mix-pakora',
+            name: 'Mix Pakora',
+            price: 7.99,
+            badge: 'Crispy',
+            img: imgUrl('mix pakora.png'),
+            fallbackImg: GEM_3,
+            description: 'Crispy golden chickpea-battered potato, onion, and spinach fritters served with green chutney.'
+          },
+          {
+            id: 'greek-fries',
+            name: 'Greek Fries',
+            price: 6.99,
+            img: imgUrl('greek fries.png'),
+            fallbackImg: imgUrl('Fries_ Crispy & Loaded.png'),
+            description: 'Golden fries tossed with oregano, garlic, crumbled feta cheese, and a drizzle of creamy herb dressing.'
+          },
+          {
+            id: 'chicken-cheese-loaded-fries',
+            name: 'Chicken & Cheese Loaded Fries',
+            price: 9.99,
+            badge: 'Fan Favorite',
+            img: imgUrl('chicken loaded fries.png'),
+            fallbackImg: imgUrl('greek fries.png'),
+            description: 'Crispy fries piled high with seasoned grilled chicken, melted cheese sauce, and jalapeños.'
+          },
+          {
+            id: 'beef-loaded-fries',
+            name: 'Beef Loaded Fries',
+            price: 10.99,
+            img: imgUrl('beef loaded fries.png'),
+            fallbackImg: imgUrl('greek fries.png'),
+            description: 'Seasoned fries topped with savory spiced beef, warm cheddar sauce, and signature house drizzle.'
+          }
         ]
       },
       {
@@ -411,9 +744,33 @@
         name: 'Pasta & Spaghetti',
         subtitle: 'Creamy Alfredo & fiery street-style spaghetti',
         items: [
-          { id: 'chicken-alfredo-pasta', name: 'Chicken Alfredo Pasta', price: 13.99, badge: 'House Special', img: imgUrl('alferdo pasta.png'), description: 'Fettuccine tossed in rich, velvety garlic parmesan cream sauce topped with sliced grilled chicken.' },
-          { id: 'spicy-spaghetti-veg', name: 'Spicy Spaghetti Special (Veg)', price: 11.99, badge: 'Vegetarian', img: imgUrl('Pasta & Spaghetti House Specials.png'), description: 'Fiery spiced spaghetti tossed with crisp bell peppers, onions, and signature chili garlic sauce.' },
-          { id: 'spicy-spaghetti-nonveg', name: 'Spicy Spaghetti Special (Non-Veg)', price: 13.99, badge: 'Spicy Pick', img: imgUrl('Pasta & Spaghetti House Specials.png'), description: 'Fiery spiced spaghetti tossed with tender chicken strips, peppers, and signature chili sauce.' }
+          {
+            id: 'chicken-alfredo-pasta',
+            name: 'Chicken Alfredo Pasta',
+            price: 13.99,
+            badge: 'House Special',
+            img: imgUrl('alferdo pasta.png'),
+            fallbackImg: imgUrl('alferdero pasta.png'),
+            description: 'Fettuccine tossed in rich, velvety garlic parmesan cream sauce topped with sliced grilled chicken.'
+          },
+          {
+            id: 'spicy-spaghetti-veg',
+            name: 'Spicy Spaghetti Special (Veg)',
+            price: 11.99,
+            badge: 'Vegetarian',
+            img: imgUrl('veg spaghetti.png'),
+            fallbackImg: GEM_4,
+            description: 'Fiery spiced spaghetti tossed with crisp bell peppers, onions, and signature chili garlic sauce.'
+          },
+          {
+            id: 'spicy-spaghetti-nonveg',
+            name: 'Spicy Spaghetti Special (Non-Veg)',
+            price: 13.99,
+            badge: 'Spicy Pick',
+            img: imgUrl('chicken spaghetti.png'),
+            fallbackImg: GEM_4,
+            description: 'Fiery spiced spaghetti tossed with tender chicken strips, peppers, and signature chili sauce.'
+          }
         ]
       },
       {
@@ -421,10 +778,39 @@
         name: 'Breakfast & Omelettes',
         subtitle: 'Freshly made • Served daily',
         items: [
-          { id: 'french-omelette', name: 'French Omelette', price: 8.99, img: imgUrl('6.png'), description: 'Fluffy, golden folded omelette seasoned with herbs and melted cheese, cooked fresh to order.' },
-          { id: 'chicken-omelette', name: 'Chicken Omelette', price: 10.99, badge: 'Hearty', img: imgUrl('6.png'), description: 'Three-egg omelette stuffed with spiced diced chicken, melted cheese, and fresh herbs.' },
-          { id: 'two-half-fried-eggs', name: 'Two Half-Fried Eggs with Bread', price: 6.89, img: imgUrl('6.png'), description: 'Two sunny-side-up eggs cooked to order served with toasted bread.' },
-          { id: 'egg-sandwich', name: 'Egg Sandwich', price: 7.99, img: imgUrl('6.png'), description: 'Creamy seasoned egg salad layered between toasted whole-grain bread slices.' }
+          {
+            id: 'french-omelette',
+            name: 'French Omelette',
+            price: 8.99,
+            img: imgUrl('french omelette.png'),
+            fallbackImg: imgUrl('6.png'),
+            description: 'Fluffy, golden folded omelette seasoned with herbs and melted cheese, cooked fresh to order.'
+          },
+          {
+            id: 'chicken-omelette',
+            name: 'Chicken Omelette',
+            price: 10.99,
+            badge: 'Hearty',
+            img: imgUrl('chicken omelette.png'),
+            fallbackImg: imgUrl('6.png'),
+            description: 'Three-egg omelette stuffed with spiced diced chicken, melted cheese, and fresh herbs.'
+          },
+          {
+            id: 'two-half-fried-eggs',
+            name: 'Two Half-Fried Eggs with Bread',
+            price: 6.89,
+            img: imgUrl('half fried eggs.png'),
+            fallbackImg: imgUrl('6.png'),
+            description: 'Two sunny-side-up eggs cooked to order served with toasted bread.'
+          },
+          {
+            id: 'egg-sandwich',
+            name: 'Egg Sandwich',
+            price: 7.99,
+            img: imgUrl('egg sandwich.png'),
+            fallbackImg: imgUrl('6.png'),
+            description: 'Creamy seasoned egg salad layered between toasted whole-grain bread slices.'
+          }
         ]
       },
       {
@@ -432,11 +818,48 @@
         name: 'Bread & Paratha',
         subtitle: 'Hot off the tawa & tandoor',
         items: [
-          { id: 'paratha', name: 'Paratha', price: 3.49, img: imgUrl('paratha.png'), description: 'Flaky, multi-layered whole wheat flatbread pan-griddled until golden with ghee.' },
-          { id: 'cheese-paratha', name: 'Cheese Paratha', price: 5.99, badge: 'Popular', img: imgUrl('cheese paratha .png'), description: 'Crisp griddled paratha stuffed with gooey melted cheese and mild herbs.' },
-          { id: 'makki-ki-roti', name: 'Makki ki Roti', price: 3.99, img: imgUrl('makaii ki roti.png'), description: 'Rustic hand-patted golden cornmeal flatbread cooked on a hot tawa.' },
-          { id: 'sesame-naan', name: 'Sesame Naan', price: 4.49, img: imgUrl('Bread & Paratha Menu.png'), description: 'Soft leavened tandoori flatbread topped with toasted white sesame seeds.' },
-          { id: 'garlic-naan', name: 'Garlic Naan', price: 3.99, badge: 'Favorite', img: imgUrl('Bread & Paratha Menu.png'), description: 'Warm tandoor-baked naan brushed with roasted garlic butter and fresh cilantro.' }
+          {
+            id: 'paratha',
+            name: 'Paratha',
+            price: 3.49,
+            img: imgUrl('paratha.png'),
+            fallbackImg: imgUrl('cheese paratha .png'),
+            description: 'Flaky, multi-layered whole wheat flatbread pan-griddled until golden with ghee.'
+          },
+          {
+            id: 'cheese-paratha',
+            name: 'Cheese Paratha',
+            price: 5.99,
+            badge: 'Popular',
+            img: imgUrl('cheese paratha .png'),
+            fallbackImg: imgUrl('paratha.png'),
+            description: 'Crisp griddled paratha stuffed with gooey melted cheese and mild herbs.'
+          },
+          {
+            id: 'makki-ki-roti',
+            name: 'Makki ki Roti',
+            price: 3.99,
+            img: imgUrl('makaii ki roti.png'),
+            fallbackImg: imgUrl('paratha.png'),
+            description: 'Rustic hand-patted golden cornmeal flatbread cooked on a hot tawa.'
+          },
+          {
+            id: 'sesame-naan',
+            name: 'Sesame Naan',
+            price: 4.49,
+            img: imgUrl('sesame naan.png'),
+            fallbackImg: imgUrl('paratha.png'),
+            description: 'Soft leavened tandoori flatbread topped with toasted white sesame seeds.'
+          },
+          {
+            id: 'garlic-naan',
+            name: 'Garlic Naan',
+            price: 3.99,
+            badge: 'Favorite',
+            img: imgUrl('garlic naan.png'),
+            fallbackImg: imgUrl('paratha.png'),
+            description: 'Warm tandoor-baked naan brushed with roasted garlic butter and fresh cilantro.'
+          }
         ]
       },
       {
@@ -444,18 +867,108 @@
         name: 'Desserts, Lassi & Chai',
         subtitle: 'Traditional sweets, chilled lassis & hot Karak chai',
         items: [
-          { id: 'mango-delight', name: 'Mango Delight', price: 5.99, badge: 'Dessert', img: imgUrl('Lassi & Drinks Refreshments.png'), description: 'Layered creamy mango dessert pudding topped with sweet Alphonso mango puree.' },
-          { id: 'desi-ghee-halwa', name: 'Desi Ghee Halwa', price: 5.99, badge: 'Traditional', img: imgUrl('Lassi & Drinks Refreshments.png'), description: 'Warm, aromatic semolina halwa slow-cooked in pure desi ghee and garnished with nuts.' },
-          { id: 'sweet-lassi', name: 'Sweet Lassi', price: 4.99, img: imgUrl('Lassi & Drinks Refreshments.png'), description: 'Chilled, frothy traditional yogurt drink lightly sweetened and blended smooth.' },
-          { id: 'salty-lassi', name: 'Salty Lassi', price: 4.99, img: imgUrl('Lassi & Drinks Refreshments.png'), description: 'Refreshing savory churned yogurt drink with a hint of roasted cumin and salt.' },
-          { id: 'mango-lassi', name: 'Mango Lassi', price: 5.99, badge: 'Must Try', img: imgUrl('Lassi & Drinks Refreshments.png'), description: 'Rich, creamy Alphonso mango and yogurt smoothie blended to perfection.' },
-          { id: 'karak-desi-chai', name: 'Karak Desi Chai', price: 3.49, badge: 'Hot', img: imgUrl('Lassi & Drinks Refreshments.png'), description: 'Strong, aromatic Pakistani milk tea brewed with crushed green cardamom.' },
-          { id: 'kashmiri-pink-chai', name: 'Kashmiri Pink Chai', price: 4.49, badge: 'Specialty', img: imgUrl('Lassi & Drinks Refreshments.png'), description: 'Velvety rose-hued Kashmiri noon chai topped with crushed pistachios and almonds.' },
-          { id: 'coffee', name: 'Coffee', price: 2.99, img: imgUrl('Lassi & Drinks Refreshments.png'), description: 'Freshly brewed hot roast coffee.' },
-          { id: 'mint-margarita', name: 'Mint Margarita', price: 4.99, badge: 'Refreshing', img: imgUrl('Lassi & Drinks Refreshments.png'), description: 'Chilled blended fresh mint, lime juice, black salt, and sparkling soda refresher.' },
-          { id: 'lemon-soda', name: 'Lemon Soda', price: 3.99, img: imgUrl('Lassi & Drinks Refreshments.png'), description: 'Zesty fresh-squeezed lemon sparkling cooler.' },
-          { id: 'bottled-sodas', name: 'Bottled Sodas', price: 1.99, img: imgUrl('Lassi & Drinks Refreshments.png'), description: 'Ice-cold assorted bottled sodas.' },
-          { id: 'bottled-water', name: 'Bottled Water', price: 0.99, img: imgUrl('Lassi & Drinks Refreshments.png'), description: 'Chilled purified bottled spring water.' }
+          {
+            id: 'mango-delight',
+            name: 'Mango Delight',
+            price: 5.99,
+            badge: 'Dessert',
+            img: imgUrl('mango delight.png'),
+            fallbackImg: imgUrl('Lassi & Drinks Refreshments.png'),
+            description: 'Layered creamy mango dessert pudding topped with sweet Alphonso mango puree.'
+          },
+          {
+            id: 'desi-ghee-halwa',
+            name: 'Desi Ghee Halwa',
+            price: 5.99,
+            badge: 'Traditional',
+            img: imgUrl('desi ghee halwa.png'),
+            fallbackImg: imgUrl('Lassi & Drinks Refreshments.png'),
+            description: 'Warm, aromatic semolina halwa slow-cooked in pure desi ghee and garnished with nuts.'
+          },
+          {
+            id: 'sweet-lassi',
+            name: 'Sweet Lassi',
+            price: 4.99,
+            img: imgUrl('sweet lassi.png'),
+            fallbackImg: imgUrl('Lassi & Drinks Refreshments.png'),
+            description: 'Chilled, frothy traditional yogurt drink lightly sweetened and blended smooth.'
+          },
+          {
+            id: 'salty-lassi',
+            name: 'Salty Lassi',
+            price: 4.99,
+            img: imgUrl('salty lassi.png'),
+            fallbackImg: imgUrl('Lassi & Drinks Refreshments.png'),
+            description: 'Refreshing savory churned yogurt drink with a hint of roasted cumin and salt.'
+          },
+          {
+            id: 'mango-lassi',
+            name: 'Mango Lassi',
+            price: 5.99,
+            badge: 'Must Try',
+            img: imgUrl('mango lassi.png'),
+            fallbackImg: imgUrl('Lassi & Drinks Refreshments.png'),
+            description: 'Rich, creamy Alphonso mango and yogurt smoothie blended to perfection.'
+          },
+          {
+            id: 'karak-desi-chai',
+            name: 'Karak Desi Chai',
+            price: 3.49,
+            badge: 'Hot',
+            img: imgUrl('karak chai.png'),
+            fallbackImg: imgUrl('Lassi & Drinks Refreshments.png'),
+            description: 'Strong, aromatic Pakistani milk tea brewed with crushed green cardamom.'
+          },
+          {
+            id: 'kashmiri-pink-chai',
+            name: 'Kashmiri Pink Chai',
+            price: 4.49,
+            badge: 'Specialty',
+            img: imgUrl('kashmiri chai.png'),
+            fallbackImg: imgUrl('Lassi & Drinks Refreshments.png'),
+            description: 'Velvety rose-hued Kashmiri noon chai topped with crushed pistachios and almonds.'
+          },
+          {
+            id: 'coffee',
+            name: 'Coffee',
+            price: 2.99,
+            img: imgUrl('coffee.png'),
+            fallbackImg: imgUrl('Lassi & Drinks Refreshments.png'),
+            description: 'Freshly brewed hot roast coffee.'
+          },
+          {
+            id: 'mint-margarita',
+            name: 'Mint Margarita',
+            price: 4.99,
+            badge: 'Refreshing',
+            img: imgUrl('mint margarita.png'),
+            fallbackImg: imgUrl('Lassi & Drinks Refreshments.png'),
+            description: 'Chilled blended fresh mint, lime juice, black salt, and sparkling soda refresher.'
+          },
+          {
+            id: 'lemon-soda',
+            name: 'Lemon Soda',
+            price: 3.99,
+            img: imgUrl('lemon soda.png'),
+            fallbackImg: imgUrl('Lassi & Drinks Refreshments.png'),
+            description: 'Zesty fresh-squeezed lemon sparkling cooler.'
+          },
+          {
+            id: 'bottled-sodas',
+            name: 'Bottled Sodas',
+            price: 1.99,
+            img: imgUrl('bottled soda.png'),
+            fallbackImg: imgUrl('Lassi & Drinks Refreshments.png'),
+            description: 'Ice-cold assorted bottled sodas.'
+          },
+          {
+            id: 'bottled-water',
+            name: 'Bottled Water',
+            price: 0.99,
+            img: imgUrl('bottled water.png'),
+            fallbackImg: imgUrl('Lassi & Drinks Refreshments.png'),
+            description: 'Chilled purified bottled spring water.'
+          }
         ]
       }
     ];
@@ -468,6 +981,8 @@
     let cart = [];
     let submittedOrder = null;
     let checkoutFormState = { name: '', phone: '', type: 'Pickup', spiceLevel: 'Medium' };
+    let customImages = JSON.parse(localStorage.getItem('512_custom_images') || '{}');
+    let pendingPhotoItemId = null;
 
     const ALL_ITEMS = MENU_CATEGORIES.flatMap(c => c.items);
 
@@ -486,6 +1001,7 @@
       mobileBarCount: document.getElementById('mobileBarCount'),
       mobileBarTotal: document.getElementById('mobileBarTotal'),
       navCartCount: document.getElementById('navCartCount'),
+      manualPhotoInput: document.getElementById('manualPhotoInput'),
       toast: document.getElementById('toast'),
       toastMsg: document.getElementById('toastMsg'),
       yearSpan: document.getElementById('yearSpan')
@@ -500,8 +1016,31 @@
       els.toastMsg.textContent = msg;
       els.toast.classList.remove('opacity-0');
       clearTimeout(window._toastTimer);
-      window._toastTimer = setTimeout(() => els.toast.classList.add('opacity-0'), 2200);
+      window._toastTimer = setTimeout(() => els.toast.classList.add('opacity-0'), 2400);
     }
+
+    function pickManualPhoto(itemId) {
+      pendingPhotoItemId = itemId;
+      els.manualPhotoInput.value = '';
+      els.manualPhotoInput.click();
+    }
+
+    els.manualPhotoInput.addEventListener('change', (e) => {
+      const file = e.target.files && e.target.files[0];
+      if (!file || !pendingPhotoItemId) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        try {
+          customImages[pendingPhotoItemId] = reader.result;
+          localStorage.setItem('512_custom_images', JSON.stringify(customImages));
+          renderMenu();
+          showToast('Updated dish photo');
+        } catch (err) {
+          showToast('Image too large for browser storage — upload smaller file');
+        }
+      };
+      reader.readAsDataURL(file);
+    });
 
     function syncCheckoutState(prefix) {
       const nameEl = document.getElementById(prefix + '-name');
@@ -515,7 +1054,7 @@
     }
 
     function renderTabs() {
-      const tabs = [{ id: 'all', name: 'All Items' }, ...MENU_CATEGORIES.map(c => ({ id: c.id, name: c.name }))];
+      const tabs = [{ id: 'all', name: 'Full Menu (All)' }, ...MENU_CATEGORIES.map(c => ({ id: c.id, name: c.name }))];
       els.categoryTabs.innerHTML = tabs.map(t => `
         <button
           type="button"
@@ -570,22 +1109,33 @@
             <span class="text-xs font-bold text-stone-400">${cat.items.length} items</span>
           </div>
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-            ${cat.items.map(item => `
+            ${cat.items.map(item => {
+              const displayImg = customImages[item.id] || item.img;
+              const fallback = item.fallbackImg || GEM_1;
+              return `
               <article class="bg-white border border-stone-200 rounded-12 overflow-hidden shadow-xs hover:shadow-md transition flex flex-col justify-between">
                 <div>
-                  <div class="relative h-48 w-full bg-stone-900 overflow-hidden">
+                  <div class="relative h-48 w-full bg-stone-900 overflow-hidden group">
                     <img
-                      src="${item.img}"
-                      onerror="this.onerror=null; this.src='https://raw.githubusercontent.com/Malika1214/512-Flame-N-grill/main/1.png';"
+                      src="${displayImg}"
+                      onerror="this.onerror=null; this.src='${fallback}';"
                       alt="${item.name}"
                       loading="lazy"
-                      class="w-full h-full object-cover object-center hover:scale-105 transition duration-300"
+                      class="w-full h-full object-cover object-center group-hover:scale-105 transition duration-300"
                     />
                     ${item.badge ? `
                       <span class="absolute top-2.5 left-2.5 bg-stone-950/85 text-brand text-[10px] font-extrabold uppercase tracking-wider px-2.5 py-1 rounded-lg border border-brand/30">
                         ${item.badge}
                       </span>
                     ` : ''}
+                    <button
+                      type="button"
+                      onclick="pickManualPhoto('${item.id}')"
+                      title="Change dish photo"
+                      class="absolute bottom-2 right-2 bg-stone-950/80 hover:bg-brand text-white text-[10px] font-bold px-2.5 py-1 rounded-lg border border-white/15 opacity-90 hover:opacity-100 transition cursor-pointer"
+                    >
+                      Change Photo
+                    </button>
                   </div>
                   <div class="p-4 pb-2 space-y-1.5">
                     <div class="flex items-start justify-between gap-2">
@@ -611,7 +1161,7 @@
                   </button>
                 </div>
               </article>
-            `).join('')}
+            `;}).join('')}
           </div>
         </section>
       `).join('');
